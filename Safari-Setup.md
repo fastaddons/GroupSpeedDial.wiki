@@ -1,5 +1,5 @@
-__Group Speed Dial Pro__ needs access to all hosts (domains) in order to create thumbnails and download fav-icons.  
-If you don't grant access to all domains, some features will not work correctly.
+__Group Speed Dial Pro__ needs access to all hosts (domains) in order to create thumbnails and download favicons.  
+If you don't grant it access to all domains, some features will not work correctly.
 
 ### How to allow for all domains:
 1. click the toolbar icon
