@@ -11,11 +11,7 @@ If you don't grant it access to all domains, some features will not work correct
 
 ### How to override New Tab page:
 1. click "Safari" in the menu bar and choose "Preferences..."
-1. on the tab "General" change the "New tabs open with" to "Empty Page"  
-   (to override Homepage, set it to "about:blank")
-1. open Options page in Group Speed Dial and enable "Replace Safari Empty Page with your Dials page"
-
-   
+1. on the tab "General" change "New tabs open with" to "Homepage" and set "Homepage" to `about:home`
 
 ![Setup image](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/safari_setup/safari_new_tab_setup.png)
 
