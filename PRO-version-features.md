@@ -12,9 +12,15 @@ You can also create custom search inputs for any page you want. See this [video 
 Similarly you can create dial that will hold multiple pages in a one list:  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/multi_page.png)
 
-### Adding opened pages to your dials
-Click the toolbar icon / "Add XX tabs to dials" and then choose where. You can even store them together as a single Multi-page dial!  
+### Save all opened tabs
+Click the toolbar icon / "Add XX tabs to dials" and then choose target dials.  
+You can even store them together as a single Multi-page dial!  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/add_multiple.png)
+
+### Live dials
+Have a real fully interacting page loaded into a dial.  
+You can also combine it with "Crop / Scale" feature to see only the part you need. Ideal for weather info, real-time graphs, dashboards, etc:  
+![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/live_dials.png)
 
 
 
