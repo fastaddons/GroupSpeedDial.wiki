@@ -35,4 +35,8 @@ Assign dial into a specific Firefox container.
 It works also on Search dials and Multi-page dials! The color of container is visible under each dial title:  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/firefox_containers.png)
 
+# Options page synchronization
+Backup or synchronize your settings between your devices:  
+![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/settings_sync.png)
+
 
