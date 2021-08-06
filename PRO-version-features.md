@@ -8,4 +8,13 @@ Add multiple search inputs into one dial!
 You can also create custom search inputs for any page you want. See this [video tutorial](https://www.youtube.com/watch?v=p0BMtKJGYhU) for more info.  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/search_engines.png)
 
+### Multi-page dial
+Similarly you can create dial that will hold multiple pages in a one list:  
+![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/multi_page.png)
+
+### Adding opened pages to your dials
+Click the toolbar icon / "Add XX tabs to dials" and then choose where. You can even store them together as a single Multi-page dial!  
+![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/add_multiple.png)
+
+
 
