@@ -27,12 +27,12 @@ Schedule days and time when you want to be productive:
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/schedule_productivity.png)
 
 # Rows / Columns colors
-Organize your dials by coloring rows / columns:
+Organize your dials by coloring rows / columns:  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/column_colors.png)
 
 # Firefox Containers support
 Assign dial into a specific Firefox container.  
-It works also on Search dials and Multi-page dials!
+It works also on Search dials and Multi-page dials! The color of container is visible under each dial title:  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/firefox_containers.png)
 
 
