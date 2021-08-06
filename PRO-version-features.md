@@ -9,16 +9,16 @@ You can also create custom search inputs for any page you want. See this [video 
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/search_engines.png)
 
 # Multi-page dial
-Similarly you can create dial that will hold multiple pages in a one list:  
+If you have a bunch of links that you need to store somewhere or if you want to open set of links with a single click, use Multi-page dial:  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/multi_page.png)
 
 # Save all opened tabs
 Click the toolbar icon / "Add XX tabs to dials" and then choose target dials.  
-You can even store them together as a single Multi-page dial!  
+You can store them one by one or together as a single Multi-page dial!  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/add_multiple.png)
 
 # Live dials
-Have a real fully interacting page loaded into a dial.  
+Load fully interacting page loaded into a dial!  
 You can also combine it with "Crop / Scale" feature to see only the part you need. Ideal for weather info, real-time graphs, dashboards, etc:  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/live_dials.gif)
 
@@ -27,7 +27,7 @@ Schedule days and time when you want to be productive:
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/schedule_productivity.png)
 
 # Rows / Columns colors
-Organize your dials by coloring rows / columns:  
+Organize your dials by coloring rows or columns:  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/column_colors.png)
 
 # Firefox Containers support
