@@ -20,10 +20,5 @@ You can even store them together as a single Multi-page dial!
 ### Live dials
 Have a real fully interacting page loaded into a dial.  
 You can also combine it with "Crop / Scale" feature to see only the part you need. Ideal for weather info, real-time graphs, dashboards, etc:  
+![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/live_dials.gif)
 
-<!-- blank line -->
-<figure class="video_container">
-  <video src="https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/live_dials.mp4" poster="https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/live_dials.png" width="1146" height="378" controls preload></video>
-</figure>
-
-[![Alternate Text]({https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/live_dials.png})]({https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/live_dials.mp4} "Link Title")
