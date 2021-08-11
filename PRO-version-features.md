@@ -27,7 +27,7 @@ Schedule days and time when you want to be productive:
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/schedule_productivity.png)
 
 # Rows / Columns colors
-Organize your dials by coloring rows or columns:  
+Organize your dials by coloring rows or columns. Wondering what those locks are? Those are distracting dials locked by the Productivity mode.  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/column_colors.png)
 
 # Firefox Containers support
