@@ -1,6 +1,6 @@
 # Resize dial
 Split dial into multiple smaller dials!  
-Here you can see Normal dial / Tiny dials / Horizontally spit dials:  
+Here you can see Normal dial / Tiny dials / Horizontally split dials:  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/resize_dial.png)
 
 # Multiple search engines
