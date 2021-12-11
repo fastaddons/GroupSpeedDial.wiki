@@ -9,12 +9,6 @@ If you don't grant it access to all domains, some features will not work correct
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/safari_setup/safari_setup.png)
 
 
-### How to override New Tab page:
-1. click "Safari" in the menu bar and choose "Preferences..."
-1. on the tab "General" change "New tabs open with" to "Homepage" and set "Homepage" to `about:home`
-
-![Setup image](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/safari_setup/safari_new_tab_setup.png)
-
 ### How to open Dials page with your keyboard:
 There are two shortcuts available:
 - use "Ctrl + T" to open dials page in the New tab
