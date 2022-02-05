@@ -6,4 +6,5 @@ This online documentation is a work-in-progress, so many pages are still missing
 - thinking about upgrading to PRO? See the **[List of PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features)**.
 
 ## Solving problems: ##
+- **[Recovery of lost dials](https://github.com/fastaddons/GroupSpeedDial/wiki/Recovery-of-your-dials,-how-are-dials-stored-and-how-to-make-a-backup)**
 - **[How to use locally stored .HTML files](https://github.com/fastaddons/GroupSpeedDial/wiki/Opening-local-.HTML-pages-stored-on-drive)**
