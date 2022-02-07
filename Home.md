@@ -2,8 +2,9 @@
 This online documentation is a work-in-progress, so many pages are still missing and will be added soon.
 
 ## Popular pages: ##
-- Safari users, checkout the **[Safari Setup](https://github.com/fastaddons/GroupSpeedDial/wiki/Safari-Setup)** guide.
-- thinking about upgrading to PRO? See the **[List of PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features)**.
+- **[Safari Setup](https://github.com/fastaddons/GroupSpeedDial/wiki/Safari-Setup)** - basic guide for the new Safari users.
+- **[Android Setup](https://github.com/fastaddons/GroupSpeedDial/wiki/Android-Setup,-how-to-access-your-dials-on-your-phone)** - how to access your dials on phones.
+- **[List of PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features)** - are you thinking about upgrading to PRO? You will support author of this addon - [Juraj Mäsiar](https://blog.mozilla.org/addons/2020/06/15/Friend-Of-Add-ons-Juraj-Masiar/) (thank you!).
 
 ## Solving problems: ##
 - **[Recovery of lost dials](https://github.com/fastaddons/GroupSpeedDial/wiki/Recovery-of-your-dials,-how-are-dials-stored-and-how-to-make-a-backup)**
