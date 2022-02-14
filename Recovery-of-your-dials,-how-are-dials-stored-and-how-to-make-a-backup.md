@@ -12,7 +12,6 @@
 - dials data **cannot be recovered directly from hard drive** or backup of your Firefox / Chrome profile folder.  
 Why? Browsers uses complex databases to store all addons data (including thumbnails). There is no simple file with addon data which could be copied to a new installation. If you have a backup of a whole profile, restore the whole profile, that's the only way to get to your dials data.
 
-
 ## Recovery option - "History / Backups" ##
 Each device has a local backups which can be used to undo any recent change.  
 This is the best and easiest solution for most problems. You can access it from the dials page main menu:  
@@ -22,6 +21,11 @@ This is the best and easiest solution for most problems. You can access it from 
 ## Recovery from your [Cloud server](https://group-speed-dial.fastaddons.com/) account ##
 If you have a new device and you want to download a backup from the cloud, simply login to your [cloud account](https://group-speed-dial.fastaddons.com/).  
 If you have problems recovering your cloud dials, contact me to my support email.
+
+## Recovery option - manual backup ##
+All your data (including thumbnails) can be exported to a single file from the Options page / Import backup tab:  
+![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/backup/export_backup_to_file.png)  
+You can then use this file to import your data in any supported browser.
 
 ## Recovery from old HDD/SSD extracted from broken device ##
 As mentioned before, it's best to restore whole Firefox / Chrome profile. That will restore all data.  
