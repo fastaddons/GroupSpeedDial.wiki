@@ -14,7 +14,7 @@ Browsers have auto-correction mechanisms and **often all you need to do is resta
 
 ### What if restarting PC didn't helped
 **Before we proceed, make sure you have a backup!**  
-Options page often works even if the dials page doesn't, so use it to [export your data to a file](https://github.com/fastaddons/GroupSpeedDial/wiki/Recovery-of-your-dials,-how-are-dials-stored-and-how-to-make-a-backup#recovery-option---manual-backup).
+Options page often works even if the dials page doesn't, so use it to export your data to a file - from [Options page / Import backup tab](https://github.com/fastaddons/GroupSpeedDial/wiki/Recovery-of-your-dials,-how-are-dials-stored-and-how-to-make-a-backup#recovery-option---manual-backup).
 
 Most problems with my extension can be fixed by reinstalling it (because uninstalling extension will delete all data including corrupted database files).  
 **Make sure to restart browser (or whole PC) after uninstalling it!**  
