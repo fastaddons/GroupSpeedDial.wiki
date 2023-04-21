@@ -12,6 +12,12 @@ You can also create custom search inputs for any page you want. See this [video 
 If you have a bunch of links that you need to store somewhere or if you want to open set of links with a single click, use Multi-page dial:  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/multi_page.png)
 
+# Weather dial
+(available in the upcoming 22.5 version)  
+See the current + 5 days forecast anywhere in the world:  
+![image](https://user-images.githubusercontent.com/6358971/233644115-ac4c4760-2bdf-4d8c-b7d9-24ee24f78dec.png)
+
+
 # Save all opened tabs
 Click the toolbar icon / "Add XX tabs to dials" and then choose target dials.  
 You can store them one by one or together as a single Multi-page dial!  
