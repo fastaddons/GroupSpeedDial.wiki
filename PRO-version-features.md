@@ -28,6 +28,11 @@ You can store them one by one or together as a single Multi-page dial!
 See the current + 5 days forecast anywhere in the world:  
 ![image](https://user-images.githubusercontent.com/6358971/233644115-ac4c4760-2bdf-4d8c-b7d9-24ee24f78dec.png)
 
+# Unlimited Tags support:
+Mark your dials using Tags!  
+![image](https://github.com/fastaddons/GroupSpeedDial/assets/6358971/c7c8afc3-6603-41a0-ac57-2dc13b7bd09a)
+![image](https://github.com/fastaddons/GroupSpeedDial/assets/6358971/bf7c4afa-28c9-4ce8-9599-775924c2149f)
+
 # Productivity mode scheduler
 Schedule days and time when you want to be productive:  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/schedule_productivity.png)
