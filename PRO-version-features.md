@@ -50,4 +50,10 @@ It works also on Search dials and Multi-page dials! The color of container is vi
 Backup or synchronize your settings between your devices:  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/settings_sync.png)
 
+# All these features for a monthly/yearly payment?
+Hello :), Juraj here, author of 15+ addons, most of them completely free.  
+If you decide to [upgrade to PRO](https://www.patreon.com/fastaddons), you are not supporting "big evil company", your money goes to independent skilled [full-time addon developer from Slovakia](https://blog.mozilla.org/addons/2020/06/15/Friend-Of-Add-ons-Juraj-Masiar/) :).  
+
+To be honest, this single addon is paying for all the work I'm doing (on all my addons) and for all the bills I have to pay.  
+Thank you for supporting me! :)
 
