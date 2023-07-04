@@ -1,13 +1,13 @@
 ## No addons support in your Android browser? No problem! ##
 Most mobile browsers doesn't support installing addons/extensions, notably Chrome.  
-Even modern [Firefox for Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox) supports only a very limited set of pre-selected addons, to install all addons one have to use their Nightly release.  
+Even modern [Firefox for Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox) supports only a very limited set of pre-selected addons, to install all addons one have to use their Beta release.  
 
 
-### [Firefox Browser (Nightly for Developers)](https://play.google.com/store/apps/details?id=org.mozilla.fenix) ###
+### [Firefox Beta for Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox_beta) ###
 This is the only mobile browser where you can install full-version of my addon.  
 However, note that:
-- browser may be unstable (more than a beta version)
-- it's updated very often
+- beta version sometimes comes with issues - but most bugs is already caught in Nightly version
+- it's updated every week (release version updates one a month)
 - addon installation is complicated, see the [official guide](https://blog.mozilla.org/addons/2020/09/29/expanded-extension-support-in-firefox-for-android-nightly/) for more info
 
 
