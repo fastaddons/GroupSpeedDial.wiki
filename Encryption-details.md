@@ -1,0 +1,1 @@
+This page will explain (soon) how dials encryption and password protection works in the Group Speed Dial (in the upcoming "Share dials" feature).
