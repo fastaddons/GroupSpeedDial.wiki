@@ -18,6 +18,21 @@ This is the best and easiest solution for most problems. You can access it from 
 
 ![Screenshot 2021-03-19 14 08 06](https://user-images.githubusercontent.com/55486931/150550739-5c2ea907-2b8d-4d49-b4d9-6561e260ccfd.png)
 
+## Recovery after performing "Firefox Reset" (sometimes called "Refresh Firefox") ##
+[Resetting Firefox](https://support.mozilla.org/kb/refresh-firefox-reset-add-ons-and-settings) is often recommended as a fix for various issues with Firefox. And usually it helps because it creates new Firefox profile and copies some essential data to it from your old profile. This however doesn't include addons data.  
+The good news is, after performing Firefox Reset, the old profile folder will be backed up to your desktop under name "Old Firefox Data".  
+You cannot directly restore your dials from this folder, but you start new Firefox instance using this profile.  
+Follow these steps:
+1. make a copy of the "Old Firefox Data" folder (copy it from desktop to any other location, so that you have a backup!)
+1. open your refreshed Firefox and go to "about:profiles" page
+1. click "Create new profile" button
+1. click "Next" and when it asks you to enter profile name, write "delete me" and then click "Choose Folder..." button and navigate to your desktop and select the "Old Firefox Data" folder.
+1. after finishing new profile creation, on the "about:profiles" page click "Launch profile in new browser" button - this should open your old not-refreshed Firefox.
+1. backup your dials data to a file - open Options page / Import backup tab and click "export also thumbnails" button (this will create full backup in your downloads folder)
+1. close Firefox and you should still have "about:profiles" page opened
+1. since creating new profile sets it as default, you need to remove it now - find a profile called "delete me" and press "Remove" button (it will ask you if you want to delete files, click "Don't delete files", just in case)
+1. now that you have a backup of your dials, simply import it the same way as you exported it (in Options page / Import backup tab).
+
 ## Recovery from your [Cloud server](https://group-speed-dial.fastaddons.com/) account ##
 If you have a new device and you want to download a backup from the cloud, simply login to your [cloud account](https://group-speed-dial.fastaddons.com/).  
 If you have problems recovering your cloud dials, contact me to my support email.
