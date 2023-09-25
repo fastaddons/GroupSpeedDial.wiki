@@ -26,7 +26,10 @@ Follow these steps:
 1. make a copy of the "Old Firefox Data" folder (copy it from desktop to any other location, so that you have a backup!)
 1. open your refreshed Firefox and go to "about:profiles" page
 1. click "Create new profile" button
-1. click "Next" and when it asks you to enter profile name, write "delete me" and then click "Choose Folder..." button and navigate to your desktop and select the "Old Firefox Data" folder.
+1. click "Next" and when it asks you to enter profile name, write "delete me" and then click "Choose Folder..." button and navigate to your desktop and inside the "Old Firefox Data" folder - inside it there should be your profile folder, select it.
+![image](https://github.com/fastaddons/GroupSpeedDial/assets/6358971/80a7a935-07ec-4f59-8e94-759b8c4d30d2)
+
+
 1. after finishing new profile creation, on the "about:profiles" page click "Launch profile in new browser" button - this should open your old not-refreshed Firefox.
 1. backup your dials data to a file - open Options page / Import backup tab and click "export also thumbnails" button (this will create full backup in your downloads folder)
 1. close Firefox and you should still have "about:profiles" page opened
