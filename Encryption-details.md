@@ -23,7 +23,7 @@ Ecnrypted data will be uploaded to the server as "CIPHERTEXT".
     - "IV" - random initialization vector
 
 1. Data are stored in the database and UUID (converted to base64) is returned.
-The ID is then used to create sharing link, for example: "/cloud/?share=E6oL0frVQ4qoN51im-wrNQ"
+This ID is then used to create sharing link, for example: "/cloud/?share=E6oL0frVQ4qoN51im-wrNQ"
 
 ## How shared data decryption works:
 1. When user opens shared link to the encrypted dials data, he will receive following data from the server:
@@ -32,13 +32,13 @@ The ID is then used to create sharing link, for example: "/cloud/?share=E6oL0frV
 
 1. User is now presented with a password input.  
 
-1. Entered password is merged with salt and hashed using PBKDF2 with SHA-256 using 5e6 iterations (this create "HASH" of the password).  
+1. Entered password is merged with "SALT" and hashed using PBKDF2 with SHA-256 using 5e6 iterations (this creates "HASH" of the password).  
 The result "HASH" is hashed using SHA-256 to create "ACCESS_SECRET".
 
 1. Browser will send new request to the server, this time with "ACCESS_SECRET" (in a header).
 
 1. Server will compare "ACCESS_SECRET" with the "ACCESS_SECRET" in the database using "timingSafeEqual" operation.  
-If the secret matches, it will reply with the missing data - CIPHERTEXT, SECRET and IV.
+If the secret matches, server will reply with the missing data - CIPHERTEXT, SECRET and IV.
 
 1. Browser will unwrap "SECRET" using the "HASH" - which will give us master password. The "CIPHERTEXT" is then decrypted using this master password and "IV".
 
