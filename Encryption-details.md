@@ -1,3 +1,11 @@
+## Basic info about End-to-end encryption (E2EE)
+- When you protect shared dials with a password, all dials data will be encrypted on your device before they are uploaded to the server.  
+- Your password is never stored anywhere and cannot be recovered.  
+- Anyone who tries to access your shared dials (with your shared link) will not be able to use offline brute-force attack to crack your password (encrypted data are not accessible without "proof of password").  
+
+The rest of this article will explain in detail how is the encryption implemented.
+
+
 ## How E2E shared data encryption works:
 1. When user enters his password to protect the data, the password is first hashed using PBKDF2 with SHA-256 with 5 million iterations and random 128 bit "SALT".  
 The result of this operation is "HASH", which can be locally stored in the memory or in the browser "sessionStorage" (which is cleared when the tab is discarded).
