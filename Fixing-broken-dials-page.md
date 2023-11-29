@@ -4,7 +4,7 @@ Did you opened a dials page and all you can see is blank black page? Maybe with 
 - browser update
 - power outage
 - system crash
-- hard drive problems
+- hard drive problems (even if you simply run out of free space for a moment)
 - running some cleaning / optimizing software (like old version of CCleaner)
 - running any 3rd party software that can in any way modify browser files
 
