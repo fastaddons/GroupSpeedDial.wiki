@@ -12,8 +12,10 @@ _(to create it, open [Cloud Dials](https://group-speed-dial.fastaddons.com/cloud
 These mobile browsers doesn't support extensions, but you can still access your dials.  
 First, on your PC (where the Groups Speed Dials is installed), create a [cloud account](https://group-speed-dial.fastaddons.com/).  
 Then on your phone, simply login to the same account and you will be able to access your desktop dials through the [Cloud dials](https://group-speed-dial.fastaddons.com/cloud/) web-page.  
-TIP: on your PC, enable thumbnails synchronization (Options page / Thumbnails) and you will see your thumbnails also on your phone!
+
+**TIP:**  
+On your PC, enable thumbnails synchronization (Options page / Thumbnails) and you will see your thumbnails also on your phone!
 
 
-More info about cloud dials page can be found here:
+More info about cloud dials page can be found here:  
 https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page
