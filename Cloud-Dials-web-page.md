@@ -7,7 +7,8 @@ https://group-speed-dial.fastaddons.com/cloud/
 - has limited features - most notably, it can't be edited (it's for viewing only!)
 - by default doesn't have thumbnails - you need to enable Thumbnails synchronization in the extension Options page / Thumbnails
 
-You can tell that you are viewing a Cloud dials page by tab name - it will have "(cloud-dials)" text in it, for example `Home ("cloud-dials")`.
+You can tell that you are viewing a Cloud dials page by tab name - it will have "(cloud-dials)" text in it, for example:  
+`Home ("cloud-dials")`.
 
 If you want to edit your dials on Android, you need to use [Firefox for Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox).  
 Other Android browsers doesn't support installing extension.  
