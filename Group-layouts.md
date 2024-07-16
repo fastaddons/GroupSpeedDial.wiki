@@ -18,6 +18,14 @@ This most advanced layout:
   - **Center Dials**: fixed grid, where each grid cell a square, and dials are in the center of the screen
   - **Scroll Dials**: fixed grid, where each grid cell a square, and dials can be scrolled if you add enough rows
 
+Video example:  
+
+https://github.com/user-attachments/assets/1a8b8bba-bdfa-4d6f-ad0a-36a6da0adc01
+
+
+
+
+
 # Dynamic layout #
 
 # Dynamic list layout #
@@ -27,3 +35,6 @@ This most advanced layout:
 # Center dials layout #
 
 # Scroll dials layout #
+
+
+
