@@ -1,4 +1,4 @@
-# 🚧 This page is under construction... expected finish date is 2024-07-17 🚧
+## 🚧 This page is under construction... expected finish date is 2024-07-21 🚧
 
 Group Speed Dial allows you to choose from multiple layouts, in general, they can be divided into two categories:
 - **fixed layout** - will keep your existing dials in their place, even if you add or remove one dial (it's like deleting a single cell in the Excel sheet).  
