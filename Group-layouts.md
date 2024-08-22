@@ -1,5 +1,3 @@
-## 🚧 This page is under construction... expected finish date is 2024-07-21 🚧
-
 Group Speed Dial allows you to choose from multiple layouts, in general, they can be divided into two categories:
 - **fixed layout** - will keep your existing dials in their place, even if you add or remove one dial (it's like deleting a single cell in the Excel sheet).  
 To use a fixed layout, choose Grid / Fill space / Center dials or Scroll dials
@@ -30,8 +28,15 @@ The main characteristics are:
 - removing first dial will shift all other dials (to fill the empty space)
 - due to dynamic nature, it works great on all display sizes (including phone/tablet)
 
+![image](https://github.com/user-attachments/assets/8f14ebb1-42e8-47c9-b814-40993024a7a6)
+
+
 # Dynamic list layout #
 Similar to "Dynamic layout" above, but without thumbnails.  
+Ideal for big list of similar pages:
+
+![image](https://github.com/user-attachments/assets/f40a1d69-06e1-4552-807c-9d8ccef58946)
+
 
 # Fill space layout #
 This is the default layout you see on your home group when you install this extension.
