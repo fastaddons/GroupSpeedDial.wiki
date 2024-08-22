@@ -9,19 +9,24 @@ You can also combine it with "Crop / Scale" feature to see only the part you nee
 Ideal for weather info, real-time graphs, dashboards, lunch menu, etc:  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/live_dials.gif)
 
-# Multiple search engines
-Add multiple search inputs into one dial!  
-You can also create custom search inputs for any page you want. See this [video tutorial](https://www.youtube.com/watch?v=p0BMtKJGYhU) for more info.  
-![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/search_engines.png)
-
 # Multi-page dial
-If you have a bunch of links that you need to store somewhere or if you want to open set of links with a single click, use Multi-page dial:  
-![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/multi_page.png)
+If you are running out of space, Multi-page dial is a great tool to group similar links together.  
+![image](https://github.com/user-attachments/assets/ee3c8214-6dab-4e29-861c-56426e22b747)
 
 # Save all opened tabs
 Click the toolbar icon / "Add XX tabs to dials" and then choose target dials.  
 You can store them one by one or together as a single Multi-page dial!  
 ![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/add_multiple.png)
+
+# Grid layout
+The most advanced layout that allows you to resize each dial separately! [Learn more](https://github.com/fastaddons/GroupSpeedDial/wiki/Group-layouts#grid-layout).
+
+https://github.com/user-attachments/assets/1a8b8bba-bdfa-4d6f-ad0a-36a6da0adc01
+
+# Multiple search engines
+Add multiple search inputs into one dial!  
+You can also create custom search inputs for any page you want. See this [video tutorial](https://www.youtube.com/watch?v=p0BMtKJGYhU) for more info.  
+![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/search_engines.png)
 
 # Weather dial
 (available in the upcoming 22.5 version)  
