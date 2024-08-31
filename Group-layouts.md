@@ -20,6 +20,9 @@ Video example:
 
 https://github.com/user-attachments/assets/1a8b8bba-bdfa-4d6f-ad0a-36a6da0adc01
 
+### TIP - right click on empty space create new dial or to lock the grid
+![image](https://github.com/user-attachments/assets/8bb7b01e-15a4-4c4a-89cc-0999c84837a3)
+
 
 # Dynamic layout #
 This layout is most known from other speed-dial like extensions.  
