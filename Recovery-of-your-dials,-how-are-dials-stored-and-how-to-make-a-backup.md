@@ -16,7 +16,7 @@ Why? Browsers uses complex databases to store all addons data (including thumbna
 Each device has a local backups which can be used to undo any recent change.  
 This is the best and easiest solution for most problems. You can access it from the dials page main menu:  
 
-![Screenshot 2021-03-19 14 08 06](https://user-images.githubusercontent.com/55486931/150550739-5c2ea907-2b8d-4d49-b4d9-6561e260ccfd.png)
+![image](https://github.com/user-attachments/assets/02a7a370-32e8-4072-8c47-fae3c1f30c06)
 
 ## Recovery after performing "Firefox Reset" (sometimes called "Refresh Firefox") ##
 [Resetting Firefox](https://support.mozilla.org/kb/refresh-firefox-reset-add-ons-and-settings) is often recommended as a fix for various issues with Firefox. And usually it helps because it creates new Firefox profile and copies some essential data to it from your old profile. This however doesn't include addons data.  
@@ -42,7 +42,9 @@ If you have problems recovering your cloud dials, contact me to my support email
 
 ## Recovery option - manual backup ##
 All your data (including thumbnails) can be exported to a single file from the Options page / Import backup tab:  
-![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/backup/export_backup_to_file.png)  
+
+![image](https://github.com/user-attachments/assets/1a0c9329-62e8-4502-b089-b6eb71cfa72d)
+
 You can then use this file to import your data in any supported browser.
 
 ## Recovery from old HDD/SSD extracted from broken device ##
