@@ -12,6 +12,9 @@
     - do you see the same Name / Email?
     - ![account](https://github.com/user-attachments/assets/d7a2a738-0bd9-4f41-a993-f686c9d64b72)
 
+4. **to synchronize also thumbnails, check Options page / Thumbnails**
+    - ![Screenshot 2024-09-27 160114](https://github.com/user-attachments/assets/45b6a2be-91c0-4596-9ce0-9372a29d18d3)
+
 
 ## Synchronization errors
 When you open your dials page, you may encounter a synchronization error message.
