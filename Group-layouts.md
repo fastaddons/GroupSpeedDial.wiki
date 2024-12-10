@@ -6,7 +6,7 @@ To use a fixed layout, choose Grid / Fill space / Center dials or Scroll dials
 To use a dynamic layout, choose Dynamic or Dynamic list layout.
 
 
-# Grid layout #
+# Grid layout ([PRO](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features)) #
 This most advanced layout:
 - individually resize each dial
 - place each dial anywhere in the grid
