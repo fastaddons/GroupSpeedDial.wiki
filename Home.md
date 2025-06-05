@@ -15,6 +15,9 @@
 - 🔄 **[Synchronization issues](https://github.com/fastaddons/GroupSpeedDial/wiki/Synchronization-issues)**
 - 📂 **[How to use locally stored .HTML files](https://github.com/fastaddons/GroupSpeedDial/wiki/Opening-local-.HTML-pages-stored-on-drive)**
 
+## Tips and tricks: ##
+- ⌨️ **[Keyboard shortcuts](https://github.com/fastaddons/GroupSpeedDial/wiki/Keyboard-Shotcuts)**
+
 ## Information: ##
 - 🚩 [Permission justification](https://github.com/fastaddons/GroupSpeedDial/blob/master/PERMISSION_JUSTIFICATION.md)
 - 🔒 [Privacy policy](https://github.com/fastaddons/GroupSpeedDial/blob/master/PRIVACY_POLICY.md)
