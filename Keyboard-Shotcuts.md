@@ -16,6 +16,14 @@ In **Firefox**, open `about:addons` page, click the "gear" icon, and select "Man
 ![image](https://github.com/user-attachments/assets/1924810e-e436-451c-9652-fedbb0c4cd48)
 
 
+## Context menu Shortcuts
+Many applications have shortcut keys assigned for some actions.  
+This helps speed-up some repetitive tasks, for example to refresh dial thumbnail, right click it and press `R` key. Or to delete a dial, press `C` key.  
+You can find all keys in the Options page / Context menu:
+
+![context_menu_shortcuts](https://github.com/user-attachments/assets/d961f6f5-5190-46a4-912f-06fd4183bc75)
+
+
 
 ## Special shortcuts
 ### `F2`
