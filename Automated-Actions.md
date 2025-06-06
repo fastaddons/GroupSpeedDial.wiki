@@ -16,17 +16,32 @@ Conditions can be used to restrict action execution:
 - **Title is** - the page title must match perfectly
 - **Title contains** - the page title must contain specified text
 
-For example, if you want to run the actions only when the page redirects you to the login page, you can use "URL contains" condition:
+For example, if you want to run the actions only when the page redirects you to the login page, you can use "URL contains" condition:  
 
 ![url_contains](https://github.com/user-attachments/assets/0cdb6b8e-c78c-4e78-a8af-6599d0bf0a4c)
 
 ## Actions
 - **Click** - performs "Click" on the specified element on the page (button, link, image, etc...)
+  - you can specify what element to click using CSS or XPATH selector
 - **Scroll** - scroll the page by a specified number of pixels
 
-## Troubleshooting
+For example, if you want to click a button with a text "Login", use the following "Click" action:  
 
-## 🚧 Rest of the article is coming soon!
+![Screenshot 2025-06-06 at 11-03-35 Home group](https://github.com/user-attachments/assets/fea8c930-e260-455d-9ec6-960409216c29)
+
+Here we are using `XPATH` selector:  
+`//button[.//text()[normalize-space()='Login']]`
+
+Similarly, if you want to click a link with a specific text, use this `XPATH` selector:  
+`//a[.//text()[normalize-space()='Login']]`
+
+You can find more examples at the end of this article.
+
+## Await
+# 🚧 coming soon!
+
+## Troubleshooting
+# 🚧 coming soon!
 
 ## Security
 Due to security reasons, some actions on pages are purposely limited.  
@@ -38,3 +53,6 @@ Due to security reasons, some actions on pages are purposely limited.
 - actions are executed only after the page is fully loaded
 
 There is a plan to allow more actions, but it will require manually enabling them per dial, per device, after each change.
+
+## Examples:
+# 🚧 coming soon!
