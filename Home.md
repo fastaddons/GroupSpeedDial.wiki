@@ -5,6 +5,11 @@
 - ✅ **[Activating PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/Activating-PRO-version) - by linking your account with Patreon**
 - 📈 **[List of PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features)** - are you thinking about upgrading to PRO? You will support author of this addon - [Juraj Mäsiar](https://blog.mozilla.org/addons/2020/06/15/Friend-Of-Add-ons-Juraj-Masiar/) (thank you!).
 
+## Tips and tricks: ##
+- 🗂️ **[Organize dials into groups](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-dials)**
+- 📂 **[Organize groups into folders (PRO)](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups)**
+- ⌨️ **[Keyboard shortcuts](https://github.com/fastaddons/GroupSpeedDial/wiki/Keyboard-Shotcuts)**
+
 ## Cloud dials and Android  ##
 - ☁ **[Cloud dials web-page](https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page)** - allows you to access your dials everywhere - even on your phone / tablet.
 - 🤖 **[Android Setup](https://github.com/fastaddons/GroupSpeedDial/wiki/Android-Setup,-how-to-access-your-dials-on-your-phone)** - how to access your dials on phones.
@@ -13,10 +18,7 @@
 - 🛟 **[Recovery of lost dials](https://github.com/fastaddons/GroupSpeedDial/wiki/Recovery-of-your-dials,-how-are-dials-stored-and-how-to-make-a-backup)**
 - 🚑 **[Fixing broken dials page](https://github.com/fastaddons/GroupSpeedDial/wiki/Fixing-broken-dials-page)**
 - 🔄 **[Synchronization issues](https://github.com/fastaddons/GroupSpeedDial/wiki/Synchronization-issues)**
-- 📂 **[How to use locally stored .HTML files](https://github.com/fastaddons/GroupSpeedDial/wiki/Opening-local-.HTML-pages-stored-on-drive)**
-
-## Tips and tricks: ##
-- ⌨️ **[Keyboard shortcuts](https://github.com/fastaddons/GroupSpeedDial/wiki/Keyboard-Shotcuts)**
+- 📁 **[How to use locally stored .HTML files](https://github.com/fastaddons/GroupSpeedDial/wiki/Opening-local-.HTML-pages-stored-on-drive)**
 
 ## Information: ##
 - 🚩 [Permission justification](https://github.com/fastaddons/GroupSpeedDial/blob/master/PERMISSION_JUSTIFICATION.md)
