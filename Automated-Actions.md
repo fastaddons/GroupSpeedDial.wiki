@@ -32,10 +32,14 @@ If you want to click a button with a text "Login", use "Actions / Click" action,
 ![Screenshot 2025-06-06 at 11-03-35 Home group](https://github.com/user-attachments/assets/fea8c930-e260-455d-9ec6-960409216c29)
 
 Here we are using `XPATH` selector:  
-`//button[.//text()[normalize-space()='Login']]`
+```
+//button[.//text()[normalize-space()='Login']]
+```
 
 Similarly, if you want to click a link with a specific text, use this `XPATH` selector:  
-`//a[.//text()[normalize-space()='Login']]`
+```
+//a[.//text()[normalize-space()='Login']]
+```
 
 You can find more examples at the end of this article.
 
