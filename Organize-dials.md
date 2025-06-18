@@ -1,7 +1,7 @@
 ## Organize dials into Groups
 The easiest way to organize your dials is categorizing them into groups:
 1. create new group:  
-   1. right click current group name / "Create new group" - this will create new group next to current one, using same layout as current one
+   1. right click current group name / "Create new group" - this will create new group next to current one, using same [layout](https://github.com/fastaddons/GroupSpeedDial/wiki/Group-layouts) as current group
    1. you can also click the "+" icon at the end of the groups list
    1. you can also "Clone group" - right click a group you want to clone / Edit group / Settings / Clone group button.
 
@@ -22,3 +22,4 @@ The easiest way to organize your dials is categorizing them into groups:
 
 ### See also:
 - [Organize Groups into Folders (PRO)](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups)
+- [Group layouts](https://github.com/fastaddons/GroupSpeedDial/wiki/Group-layouts)
