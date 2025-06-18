@@ -1,13 +1,41 @@
-Group Speed Dial allows you to choose from multiple layouts, in general, they can be divided into two categories:
-- **fixed layout** - will keep your existing dials in their place, even if you add or remove one dial (it's like deleting a single cell in the Excel sheet).  
-To use a fixed layout, choose Grid / Fill space / Center dials or Scroll dials
+## Two types of layouts
+There is total of 8 layouts in Group Speed Dial, but they can be divided into two main categories:
+- **fixed layouts** - will keep your dials in their place, even if you add or remove dials (it's like clearing cells in Excel sheet).  
 
-- **dynamic layouts** - will automatically create empty dial at the end, and removing or adding a new dial in the beginning, will shift all other dials. This is how most "speed dial" extensions works, but it may not be the best choice if you have many dials.  
-To use a dynamic layout, choose Dynamic or Dynamic list layout.
+   ![fixed_group_layouts](https://github.com/user-attachments/assets/ef00c8ab-dd2d-4412-b5c8-945d5942ceb9)
+
+
+- **dynamic layouts** - will automatically create empty dial at the end, and adding or removing a dial will shift all other dials.
+
+   ![dynamic_group_layouts](https://github.com/user-attachments/assets/de2ff646-d38f-45e0-9d6f-94baf93c4167)
+
+
+
+
+# Dynamic layout #
+This layout is most known from other speed-dial like extensions.  
+
+**The main characteristics are:**  
+- there is always a single empty dial at the end (for adding new dial)
+- removing first dial will shift all other dials (to fill the empty space)
+- due to dynamic nature, it works great on all display sizes (including phone/tablet)
+
+![image](https://github.com/user-attachments/assets/8f14ebb1-42e8-47c9-b814-40993024a7a6)
+
+
+# Dynamic list layout #
+Similar to "Dynamic layout" above, but without thumbnails.  
+It's ideal for storing a list of links:
+
+![image](https://github.com/user-attachments/assets/f40a1d69-06e1-4552-807c-9d8ccef58946)
 
 
 # Grid layout ([PRO](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features)) #
-This most advanced layout:
+This is the most advanced layout, ideal for creating custom unique interfaces.  
+Especially when combined with **Live dials**, it allows creation of powerful live dashboards!  
+*(for example: live weather info, server load stats, lunch menu from local restaurants)*
+
+**Main features:**
 - individually resize each dial
 - place each dial anywhere in the grid
 - supports up to 36 x 36 cells
@@ -20,39 +48,38 @@ Video example:
 
 https://github.com/user-attachments/assets/1a8b8bba-bdfa-4d6f-ad0a-36a6da0adc01
 
-### TIP - right click on empty space create new dial or to lock the grid
+ℹ️ TIP - right click on empty space in the grid to **Create new dial** or to **Lock dials position**
+
 ![image](https://github.com/user-attachments/assets/8bb7b01e-15a4-4c4a-89cc-0999c84837a3)
 
 
-# Dynamic layout #
-This layout is most known from other speed-dial like extensions.  
-The main characteristics are:  
-- there is always a single empty dial at the end (for adding new dial)
-- removing first dial will shift all other dials (to fill the empty space)
-- due to dynamic nature, it works great on all display sizes (including phone/tablet)
-
-![image](https://github.com/user-attachments/assets/8f14ebb1-42e8-47c9-b814-40993024a7a6)
-
-
-# Dynamic list layout #
-Similar to "Dynamic layout" above, but without thumbnails.  
-Ideal for big list of similar pages:
-
-![image](https://github.com/user-attachments/assets/f40a1d69-06e1-4552-807c-9d8ccef58946)
-
-
 # Fill space layout #
-This is the default layout you see on your home group when you install this extension.
+It's a great choice if you need to store a small amount of links in a fixed positions.  
+
 The main characteristics are:  
-- it's a fixed layout (dials stays on their places, empty dials are allowed anywhere)
-- dials will always fit the screen (so their width/height will change if you resize your browser window)
+- it's a fixed layout - dials stays on their places, empty dials are allowed anywhere
+- dials will always stretch/shrink to fit the screen
+- if you fill all dials, you'll need to add rows/columns manually in "Edit group" window
+
+![fill_space_16_9](https://github.com/user-attachments/assets/779e7b92-915e-4c87-b0a9-ca6236726a1f)
+
 
 # Center dials layout #
-Similar to "Fill space layout" (fixed layout), but:
+It's similar to "Fill space layout" (fixed layout), but:
 - dials have a fixed width/height ratio (resizing window can make them smaller or bigger)
 - dials are always in the center of the screen
 
+![fixed_center](https://github.com/user-attachments/assets/9ffead5e-6044-40ab-abff-c5e2090067c1)
+
+
 # Scroll dials layout #
-Similar to "Center dials layout" (fixed layout, fixed width/height ratio), but:
-- dials are aligned to the top
-- you can have high number of rows (you will be able to scroll dials down)
+It's a great for storing a huge number of dials - but still in their fixed positions.  
+
+**Main characteristics are:**
+- you can have "unlimited" number of rows (thanks to scrollbar)
+- dials have fixed width/height ratio
+- dials are always aligned to the top
+
+![image](https://github.com/user-attachments/assets/45bfb4b9-d8c8-4b11-8276-665ae21fd712)
+
+ℹ️ TIP: make sure increase number of rows once you activate this layout
