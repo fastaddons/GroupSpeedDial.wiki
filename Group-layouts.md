@@ -7,9 +7,7 @@ There is total of 8 layouts in Group Speed Dial, but they can be divided into tw
 
 - **dynamic layouts** - will automatically create empty dial at the end, and adding or removing a dial will shift all other dials.
 
-   ![dynamic_group_layouts](https://github.com/user-attachments/assets/de2ff646-d38f-45e0-9d6f-94baf93c4167)
-
-
+   ![dynamic_layouts](https://github.com/user-attachments/assets/b9533fc0-8c92-423c-b1e7-9675f615ef47)
 
 
 # Dynamic layout #
