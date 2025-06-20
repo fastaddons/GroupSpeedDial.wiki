@@ -20,6 +20,7 @@
 - 🚑 **[Fixing broken dials page](https://github.com/fastaddons/GroupSpeedDial/wiki/Fixing-broken-dials-page)**
 - 🔄 **[Synchronization issues](https://github.com/fastaddons/GroupSpeedDial/wiki/Synchronization-issues)**
 - 📁 **[How to use locally stored .HTML files](https://github.com/fastaddons/GroupSpeedDial/wiki/Opening-local-.HTML-pages-stored-on-drive)**
+- 🐛 **[Known browser bugs](https://github.com/fastaddons/GroupSpeedDial/wiki/Browser-bugs)**
 
 ## Information: ##
 - 🚩 [Permission justification](https://github.com/fastaddons/GroupSpeedDial/blob/master/PERMISSION_JUSTIFICATION.md)
