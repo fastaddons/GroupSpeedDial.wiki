@@ -6,6 +6,7 @@ Here you can see some notable issues. You can view them, **vote for them**, or e
 - [page thumbnails may miss some semi-transparent elements](https://bugzilla.mozilla.org/show_bug.cgi?id=1968201) - breaks screenshots
 - [page thumbnails may not show some CSS effects, like "blur"](https://bugzilla.mozilla.org/show_bug.cgi?id=1657997) - breaks screenshots
 - [Android homepage Shortcuts favicon is not fetched from extensions page](https://bugzilla.mozilla.org/show_bug.cgi?id=1964926) - bad homepage icon
+- [Page content can move 1px after scrolling](https://bugzilla.mozilla.org/show_bug.cgi?id=1801098) - Live dial content shifts 1px after scrolling
 - ["Undo Close Tab" and short-key "Ctrl + Shift + T" will now reopen hidden closed tabs! And make them visible.](https://bugzilla.mozilla.org/show_bug.cgi?id=1493431) - quite annoying!
 - [Prevent closing Firefox when updating addon (which closes that addon tabs)](https://bugzilla.mozilla.org/show_bug.cgi?id=1904287) - can break addon
 - [PBKDF2 with SHA-512 has poor performance compared to Chromium](https://bugzilla.mozilla.org/show_bug.cgi?id=1854562) - I can't use strong SHA-512 in Firefox
