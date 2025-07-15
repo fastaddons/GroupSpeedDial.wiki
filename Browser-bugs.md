@@ -8,6 +8,8 @@ Here you can see some notable issues. You can view them, **vote for them**, or e
 - [Android homepage Shortcuts favicon is not fetched from extensions page](https://bugzilla.mozilla.org/show_bug.cgi?id=1964926) - bad homepage icon
 - [Page content can move 1px after scrolling](https://bugzilla.mozilla.org/show_bug.cgi?id=1801098) - Live dial content shifts 1px after scrolling
 - ["Undo Close Tab" and short-key "Ctrl + Shift + T" will now reopen hidden closed tabs! And make them visible.](https://bugzilla.mozilla.org/show_bug.cgi?id=1493431) - quite annoying!
+- [cannot load file in the popup](https://bugzilla.mozilla.org/show_bug.cgi?id=1378527) - popup window cannot load any files
+- [requesting permissions from popup window is not visible](https://bugzilla.mozilla.org/show_bug.cgi?id=1798454) - exporting backup first time won't work (bad UX)
 - [Prevent closing Firefox when updating addon (which closes that addon tabs)](https://bugzilla.mozilla.org/show_bug.cgi?id=1904287) - can break addon
 - [PBKDF2 with SHA-512 has poor performance compared to Chromium](https://bugzilla.mozilla.org/show_bug.cgi?id=1854562) - I can't use strong SHA-512 in Firefox
 - [Scripting API can't inject into newly created tab (race condition)](https://bugzilla.mozilla.org/show_bug.cgi?id=1813585) - can randomly break certain features
