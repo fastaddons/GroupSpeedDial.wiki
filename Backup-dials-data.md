@@ -1,4 +1,4 @@
-# Using free cloud account
+# ☁️ Using free cloud account
 Simply create cloud account here:  
 https://group-speed-dial.fastaddons.com/
 
@@ -11,8 +11,9 @@ Plus you will be able to access your dials through [Cloud Dials page](https://gi
 As you can read in the [privacy policy](https://github.com/fastaddons/privacy_policy), I'm not sharing any users data with any 3rd party.  
 The cloud server is hosted at a professional Europe VPS provider [Tilaa](https://www.tilaa.com/en/about-tilaa) in Netherlands.
 
+***
 
-# Manually by exporting your dials data to a file
+# 💾 Manually by exporting your dials data to a file
 To create full backup of your dials data, click the "Export all" button in the Options page / Import backup tab:
 
 <img width="925" height="417" alt="backup_create_import" src="https://github.com/user-attachments/assets/6384d7b5-ac58-4e4f-a660-59b2f30617aa" />
@@ -24,7 +25,9 @@ To restore your dials data, load the backup file using the "Import backup file" 
 
 <img width="395" height="178" alt="backup_warning" src="https://github.com/user-attachments/assets/b403bb05-da37-4e4c-9547-7aef226c5753" />
 
-# Automatic local backups
+***
+
+# 📂 Automatic local backups
 You can also setup automatic local backups. This feature slightly differs across browsers:  
 ### Firefox / Brave
 Your automatic backups can be created only in your default "Downloads" folder, in a specified folder - by default called "gsd":  
