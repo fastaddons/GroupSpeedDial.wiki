@@ -12,6 +12,12 @@ This is a **must have** for live dashboards!
 
 https://github.com/user-attachments/assets/1a8b8bba-bdfa-4d6f-ad0a-36a6da0adc01
 
+# 📂 Organize your groups into folders
+Do you have too many groups?  
+With folders, you can "group" them into categories/folders. [Learn more](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups).
+
+![edit folder](https://github.com/user-attachments/assets/0f5ba5cd-8110-4328-bbd2-04c6c8793f20)
+
 # ⏹️ Resize dial
 Split dial into multiple smaller dials! *(useful on non-grid layouts)*  
 Here you can see Normal dial / Tiny dials / Horizontally split dials:  
@@ -71,11 +77,15 @@ Backup or synchronize your "Options page settings" between your devices:
 
 ![options_sync](https://github.com/user-attachments/assets/eca94707-b45e-4d8a-ad71-9ddc63eb8e05)
 
+***
 
-# 💳 All these features for a monthly/yearly payment?
-Hello :), Juraj here, author of 15+ addons, most of them completely free.  
-If you decide to [upgrade to PRO](https://www.patreon.com/fastaddons), you are not supporting "big evil company", your money goes to independent skilled [full-time addon developer from Slovakia](https://blog.mozilla.org/addons/2020/06/15/Friend-Of-Add-ons-Juraj-Masiar/) :).  
+# 💳 All these features for a monthly/yearly payment???
+Hello,  
+Juraj here, author of ~20 extensions, most of them completely free.  
+If you decide to [upgrade to PRO](https://www.patreon.com/fastaddons), you are not supporting "big evil company", your money goes to independent skilled [full-time addon developer from Slovakia](https://blog.mozilla.org/addons/2020/06/15/Friend-Of-Add-ons-Juraj-Masiar/).  
 
-To be honest, this single addon is paying for all the work I'm doing (on all my addons) and for all the bills I have to pay.  
+This single extension is paying for all the work I'm doing (on all my extensions), and for all the bills I have to pay.  
 Thank you for supporting me! :)
 
+![square_signal-2024-10-31-18-43-50-863](https://github.com/user-attachments/assets/0c14fa6c-e027-4939-9ea5-bd299be03dc2)  
+*[Juraj Mäsiar](https://www.linkedin.com/in/juraj-masiar/), Dolný Kubín office, October 2024*
