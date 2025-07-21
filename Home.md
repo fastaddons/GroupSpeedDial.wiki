@@ -1,28 +1,32 @@
-## Welcome to the **Group Speed Dial** wiki!  ##
-🚧 This online documentation is a work-in-progress :)
+## Welcome to the **`Group Speed Dial`** documentation!  ##
+🔴 **[Introduction video on YouTube (2:30)](https://www.youtube.com/watch?v=mgAJTjrcIRI)** will show you main features.
 
 ## PRO features ##
+By upgrading to PRO, you will further boost your productivity, and you will support development of this extension!
 - ✅ **[Activating PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/Activating-PRO-version) - by linking your account with Patreon**
-- 📈 **[List of PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features)** - are you thinking about upgrading to PRO? You will support author of this addon - [Juraj Mäsiar](https://blog.mozilla.org/addons/2020/06/15/Friend-Of-Add-ons-Juraj-Masiar/) (thank you!).
+- 📈 **[List of PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features)**
 
-## Tips and tricks: ##
+## Tips and tricks ##
 - 🗂️ **[Organize dials into groups](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-dials)**
 - 📂 **[Organize groups into folders (PRO)](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups)**
 - ⌨️ **[Keyboard shortcuts](https://github.com/fastaddons/GroupSpeedDial/wiki/Keyboard-Shotcuts)**
+
+## How to: ##
+- 💾 **[Backup dials data](https://github.com/fastaddons/GroupSpeedDial/wiki/Backup-dials-data)**
 - 📦 **[Move dials to new PC/browser](https://github.com/fastaddons/GroupSpeedDial/wiki/Moving-data-to-a-new-device-or-browser)**
 
 ## Cloud dials and Android  ##
 - ☁ **[Cloud dials web-page](https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page)** - allows you to access your dials everywhere - even on your phone / tablet.
 - 🤖 **[Android Setup](https://github.com/fastaddons/GroupSpeedDial/wiki/Android-Setup,-how-to-access-your-dials-on-your-phone)** - how to access your dials on phones.
 
-## Solving problems: ##
+## Solving problems ##
 - 🛟 **[Recovery of lost dials](https://github.com/fastaddons/GroupSpeedDial/wiki/Recovery-of-your-dials,-how-are-dials-stored-and-how-to-make-a-backup)**
 - 🚑 **[Fixing broken dials page](https://github.com/fastaddons/GroupSpeedDial/wiki/Fixing-broken-dials-page)**
 - 🔄 **[Synchronization issues](https://github.com/fastaddons/GroupSpeedDial/wiki/Synchronization-issues)**
 - 📁 **[How to use locally stored .HTML files](https://github.com/fastaddons/GroupSpeedDial/wiki/Opening-local-.HTML-pages-stored-on-drive)**
 - 🐛 **[Known browser bugs](https://github.com/fastaddons/GroupSpeedDial/wiki/Browser-bugs)**
 
-## Information: ##
+## Information ##
 - 🚩 [Permission justification](https://github.com/fastaddons/GroupSpeedDial/blob/master/PERMISSION_JUSTIFICATION.md)
 - 🔒 [Privacy policy](https://github.com/fastaddons/GroupSpeedDial/blob/master/PRIVACY_POLICY.md)
 - 🕑 [Changelog](https://addons.mozilla.org/firefox/addon/groupspeeddial/versions/)
