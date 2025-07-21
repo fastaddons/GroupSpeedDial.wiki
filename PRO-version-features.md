@@ -12,17 +12,11 @@ This is a **must have** for live dashboards!
 
 https://github.com/user-attachments/assets/1a8b8bba-bdfa-4d6f-ad0a-36a6da0adc01
 
-# 📂 Organize your groups into folders
+# 📂 Organize groups into folders
 Do you have too many groups?  
-With folders, you can "group" them into categories/folders. [Learn more](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups).
+With folders, you can categorize them into folders. [Learn more](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups).
 
 ![edit folder](https://github.com/user-attachments/assets/0f5ba5cd-8110-4328-bbd2-04c6c8793f20)
-
-# ⏹️ Resize dial
-Split dial into multiple smaller dials! *(useful on non-grid layouts)*  
-Here you can see Normal dial / Tiny dials / Horizontally split dials:  
-
-![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/resize_dial.png)
 
 # 📄 Multi-page dial
 If you are running out of space, Multi-page dial is a great tool to fit many links into tight space.  
@@ -36,6 +30,21 @@ Click the toolbar icon / "Add XX tabs to dials" and then choose target dials.
 You can store them one by one or together as a single Multi-page dial!  
 
 ![save_all](https://github.com/user-attachments/assets/5a657bdf-e386-4bad-b96f-f1a0d455e5f2)
+
+# ⏹️ Resize dial
+Split dial into multiple smaller dials! *(useful on non-grid layouts)*  
+Here you can see Normal dial / Tiny dials / Horizontally split dials:  
+
+![](https://github.com/fastaddons/GroupSpeedDial/blob/master/resources/pro_features/resize_dial.png)
+
+# ⚡ Automated actions
+Is some page asking you to click the "Login" button every day?  
+Or is your Live dial dashboard not showing the correct content and you need to "click" somewhere first?  
+With automated dial actions, you can program automated clicks on pages loaded through Group Speed Dial. [Learn more](https://github.com/fastaddons/GroupSpeedDial/wiki/Automated-Actions)
+
+<img width="1000" height="266" alt="click_action_next_button" src="https://github.com/user-attachments/assets/0f2e78d5-0477-4118-9042-0be893f4ebc0" />
+
+*(this "Click action" will find a button with text "Next" and click it)*
 
 # 🔍 Multiple search engines
 Add multiple search inputs into one dial!  
