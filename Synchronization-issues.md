@@ -32,3 +32,16 @@ This will upload your current local dials to the Cloud dials page.
 
 In both cases, after clicking the replace button, your dials will continue to synchronize to/from the cloud with each change you make.  
 And these changes are then synchronized between all your devices.
+
+## Unexpected (old) dials page?
+If you have (accidentally) created multiple accounts - for example using your existing Facebook and Google account, and you've login into the wrong (old) account, your current local dials will be automatically replaced by the dials from that account.  
+
+### Undo last change
+Recent changes to your dials can be always reverted from the main menu:  
+
+<img width="312" height="524" alt="undo_bad_sync" src="https://github.com/user-attachments/assets/bb2d0b8e-685d-492d-aae0-7c44fee0e3f5" />
+
+If you don't see the "Undo last change" in the menu, click the "History / backups" instead.  
+It will open small window where you can see all recent changes.
+
+NOTE: after you revert your dials to the previous state, these reverted dials will be automatically synchronized to the cloud account.
