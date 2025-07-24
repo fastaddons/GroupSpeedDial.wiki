@@ -1,9 +1,22 @@
-_Available in version 28.0 (currently being released to Firefox/Chrome stores)_
-
 ## Motivation
-Do you also hate it - clicking the "Login" button every time you visit some page?  
-Or scroll the page every time you want to see the daily lunch menu?  
-These mundane tasks are draining your energy and **Actions** feature is here to help!  
+- some pages will log you out within hours, forcing you to click the "Login" button almost every time you visit them (work dashboard, Wifi router, etc...)  
+- or the page always loads into wrong section, and you need to scroll/click to see the important part?  
+
+These mundane tasks will no longer drain your productive energy! :)
+
+## How it works
+Once you click a dial (or when a [Live dial](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features#-live-dials) loads), Group Speed Dial will wait for the page to load, and perform the action for you.  
+All you need to do, is specify what to click... (more-less)
+
+## It's too complicated...
+Well, yes, creating new automated action usually requires some basic HTML/CSS knowledge.  
+But I'm here to help!  
+If you need help, create new comment in this topic: 
+[⚡ Q&A: Automated Actions - real wolrd examples ➡️](https://github.com/fastaddons/GroupSpeedDial/discussions/408)
+
+## I know some HTML/CSS!
+If you have the basic knowledge, don't stop reading.  
+Here you'll learn what's possible with some simple examples.
 
 ## Conditions / Actions / Await
 ### Actions are grouped into 3 categories:
@@ -64,15 +77,15 @@ When you click a dial and nothing happens, check the **Actions log**:
 It will tell you which action failed and why.  
 
 ## Security
-Due to security reasons, some actions on pages are purposely limited.  
+Due to security reasons, some actions are purposely limited.  
 
 ### Limitations:
-- only a single **Click action** is allowed
+- only a single **Click action** is allowed (lifted in version 28.4)
 - no data input actions
 - actions are executed only when you Left click a dial and the page loads in current tab
 - actions are executed only after the page is fully loaded
 
-There is a plan to allow more actions, but it will require manually enabling them per dial, per device, after each change.
+Version 28.4 allows more than one click-action, but you'll have to enable "Allow multiple actions" checkbox on each device, after each change.  
 
 ## Examples:
 # 🚧 coming soon!
