@@ -1,18 +1,18 @@
-Did you opened your dials page and all you can see is blank black page?  
+Did you opened your dials page and all you can see is blank page?  
 Maybe with an error message in the corner?
 
 ## Before we start, make a backup!
-Open Options page, and export your dials data to a file:  
+Open Options page (through the main menu or toolbar icon), and export your dials data to a file:  
 https://github.com/fastaddons/GroupSpeedDial/wiki/Backup-dials-data#-manually-by-exporting-your-dials-data-to-a-file  
-*(even though the dials page is broken, the Options page should still work for you to make a backup)*
+*(even though the dials page is broken, the Options page should still work)*
 
 ## Why did it break?
 The common source of problems is:
-- **running out of free space** on your system drive - even for a moment - can break the storage
-- power outage / system crash
-- browser update
-- hard drive problems
-- running some PC cleaning / optimizing software (e.g. old version of CCleaner)
+- **running out of free space** on your system drive - even for a moment - can break the browser storage
+- **power outage / system crash** - can corrupt files
+- **browser update** - may introduce new bugs (data migration scripts)
+- **hard drive problems** - corrupts files
+- **running PC cleaning / optimizing software** (e.g. old versions of CCleaner)
 
 ## How to fix it:
 Browsers have auto-correction mechanisms, and often, all you need to do is restart your browser (or even better, restart PC).  
@@ -20,12 +20,12 @@ Browsers have auto-correction mechanisms, and often, all you need to do is resta
 ## What if restarting PC didn't helped
 ⚠️ **Before we proceed, make sure you have [exported a backup file](https://github.com/fastaddons/GroupSpeedDial/wiki/Backup-dials-data#-manually-by-exporting-your-dials-data-to-a-file)!** ⚠️  
 
-Since most problems is caused by broken database files in the browser storage, the solution is to reinstall the extension.  
-This is because uninstalling extension will delete all extension data, including corrupted database files.  
+Since most problems is caused by corrupted database files in the browser storage, the solution is to reinstall the extension.  
+This is because uninstalling extension will delete all extension data, including corrupted files.  
 
 ⚠️ **Make sure to restart browser right after uninstalling Group Speed Dial!** ⚠️ Otherwise browser may not delete the corrupted files.  
 
-After you install it back, it should be completely empty, so use your backup to restore your data.  
+After you install it back ([Firefox Store](https://addons.mozilla.org/addon/groupspeeddial/), [Chrome Store](https://chromewebstore.google.com/detail/groupspeeddial/imfeikbeimbfpmgfkkmjekabdehiiajc), [Edge Store](https://microsoftedge.microsoft.com/addons/detail/group-speed-dial/kojjikkbfcjakhlofbjbnlmibabmmcie)), it should be completely empty, so use your backup to restore your data.  
 Or if you have a cloud account, click the cloud icon / Login, which will automatically download your cloud dials backup:  
 
 <img width="255" height="205" alt="login_to_restore" src="https://github.com/user-attachments/assets/912f2745-dd67-421a-950e-0e270d9f38e2" />
@@ -45,4 +45,4 @@ Before using Firefox Reset, I would suggest you to setup [Firefox Sync](https://
 
 ### What if nothing helps!
 Contact me to my support email (admin@fastaddons.com).  
-Make sure to write what exactly happened, ideally include a screenshot, and if you see an error message, copy it's contents into the email.  
+Make sure to write what exactly happened, ideally include a screenshot, and if you see an error message, copy it into the email.  
