@@ -10,7 +10,7 @@
 - dials data (including thumbnails) **can be backed up also manually** - from Options page / "Import backup" tab
 
 - dials data **cannot be recovered directly from hard drive** or backup of your Firefox / Chrome profile folder.  
-Why? Browsers uses complex databases to store all addons data (including thumbnails). There is no simple file with addon data which could be copied to a new installation. If you have a backup of a whole profile, restore the whole profile, that's the only way to get to your dials data.
+Why? Browsers uses complex databases to store all addons data (including thumbnails). There is no simple file with addon data which could be copied to a new installation. If you have a backup of your whole Firefox profile, restore it using the steps below (there is also a [video tutorial](https://www.youtube.com/watch?v=JWJwmKLqnZs)).
 
 ## Recovery option - "History / Backups" ##
 Each device has a local backups which can be used to undo any recent change.  
@@ -22,7 +22,10 @@ This is the best and easiest solution for most problems. You can access it from 
 [Resetting Firefox](https://support.mozilla.org/kb/refresh-firefox-reset-add-ons-and-settings) is often recommended as a fix for various issues with Firefox. And usually it helps because it creates new Firefox profile and copies some essential data to it from your old profile. This however doesn't include addons data.  
 The good news is, after performing Firefox Reset, the old profile folder will be backed up to your desktop under name "Old Firefox Data".  
 You cannot directly restore your dials from this folder, but you start new Firefox instance using this profile.  
-Follow these steps:
+
+**🔴 I've recorded this [YouTube tutorial video (3:37)](https://www.youtube.com/watch?v=JWJwmKLqnZs) that shows how to restore your original profile.**
+
+Alternatively, follow these steps:
 1. make a copy of the "Old Firefox Data" folder (copy it from desktop to any other location, so that you have a backup!)
 1. open your refreshed Firefox and go to "about:profiles" page
 1. click "Create new profile" button
@@ -30,7 +33,8 @@ Follow these steps:
 ![image](https://github.com/fastaddons/GroupSpeedDial/assets/6358971/80a7a935-07ec-4f59-8e94-759b8c4d30d2)
 
 
-1. after finishing new profile creation, on the "about:profiles" page click "Launch profile in new browser" button - this should open your old not-refreshed Firefox.
+1. after finishing new profile creation, on the "about:profiles" page click "Launch profile in new browser" button - this should open your old not-refreshed Firefox.  
+ℹ️ _If it's not opening your old profile, simply restart Firefox and your restored profile should load automatically._
 1. backup your dials data to a file - open Options page / Import backup tab and click "export also thumbnails" button (this will create full backup in your downloads folder)
 1. close Firefox and you should still have "about:profiles" page opened
 1. since creating new profile sets it as default, you need to remove it now - find a profile called "delete me" and press "Remove" button (it will ask you if you want to delete files, click "Don't delete files", just in case)
