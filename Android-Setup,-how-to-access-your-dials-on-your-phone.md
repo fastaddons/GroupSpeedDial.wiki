@@ -1,20 +1,25 @@
-### [Firefox for Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox) ###
+## [Firefox for Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox) ###
 Firefox is the only mobile browser where you can install [Group Speed Dial](https://addons.mozilla.org/addon/groupspeeddial/).  
-However, some features won't work well. For example mobile Firefox doesn't allow overriding New tab page yet.  
+However, Firefox doesn't [allow overriding New tab](https://bugzilla.mozilla.org/show_bug.cgi?id=1871632) page yet.  
 But you can create shortcut on your homepage:  
 
+<img width="480" height="828" alt="tutorial_add_to_shortcuts" src="https://github.com/user-attachments/assets/3c86f056-ab92-4915-8b28-64bac94caa77" />
+
+---
+This will create shortcut on your home page:
+
 ![Screenshot_20240108-115733-069](https://github.com/fastaddons/GroupSpeedDial/assets/6358971/474adb60-8ae2-4e7f-b40a-a630049bf968)  
-_(to create it, open [Cloud Dials](https://group-speed-dial.fastaddons.com/cloud/) page, then click Firefox menu icon ` ⋮ ` and select `📌 Add to shortcuts`)_
+
+⚠️ *Firefox will likely use a wrong favicon due to Firefox bug: https://bugzilla.mozilla.org/show_bug.cgi?id=1964926*
 
 
+## Chrome / Edge / Opera and other mobile browsers ###
+Even in the mobile browsers where you can't install the Group Speed Dial, you can still access your desktop dials data through the [Cloud dials](https://group-speed-dial.fastaddons.com/cloud/) webpage:
+1. on your PC - where the Groups Speed Dial is installed - create [cloud account](https://group-speed-dial.fastaddons.com/).  
+This will synchronize your desktop dials to the cloud.  
+ℹ️ TIP: enable thumbnails synchronization (Options page / Thumbnails) to see your desktop thumbnails also on your phone!
 
-### Chrome / Edge / Opera and other mobile browsers ###
-These mobile browsers doesn't support extensions, but you can still access your dials.  
-First, on your PC (where the Groups Speed Dials is installed), create a [cloud account](https://group-speed-dial.fastaddons.com/).  
-Then on your phone, simply login to the same account and you will be able to access your desktop dials through the [Cloud dials](https://group-speed-dial.fastaddons.com/cloud/) web-page.  
-
-**TIP:**  
-On your PC, enable thumbnails synchronization (Options page / Thumbnails) and you will see your thumbnails also on your phone!
+2. on your phone, login to the same [cloud account](https://group-speed-dial.fastaddons.com/cloud) and you will see your desktop dials.  
 
 
 More info about cloud dials page can be found here:  
