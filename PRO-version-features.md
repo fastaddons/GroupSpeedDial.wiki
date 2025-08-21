@@ -14,7 +14,8 @@ https://github.com/user-attachments/assets/1a8b8bba-bdfa-4d6f-ad0a-36a6da0adc01
 
 # 📂 Organize groups into folders
 Do you have too many groups?  
-With folders, you can categorize them into folders. [Learn more](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups).
+With folders, you can categorize them into folders.  
+[Learn more here](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups) or see 🔴 [YouTube "how to use Folders" video (2:10)](https://www.youtube.com/watch?v=tHGQZlT1TSk).
 
 ![edit folder](https://github.com/user-attachments/assets/0f5ba5cd-8110-4328-bbd2-04c6c8793f20)
 
