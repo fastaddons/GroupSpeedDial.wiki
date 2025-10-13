@@ -23,6 +23,7 @@ By upgrading to PRO, you will further boost your productivity, and you will supp
 - 🛟 **[Recovery of lost dials](https://github.com/fastaddons/GroupSpeedDial/wiki/Recovery-of-your-dials,-how-are-dials-stored-and-how-to-make-a-backup)**
 - 🚑 **[Fixing broken dials page](https://github.com/fastaddons/GroupSpeedDial/wiki/Fixing-broken-dials-page)**
 - 🔄 **[Synchronization issues](https://github.com/fastaddons/GroupSpeedDial/wiki/Synchronization-issues)**
+- 🪟 **[Windows 7/8.1 users](https://github.com/fastaddons/GroupSpeedDial/wiki/Users-of-unsupported-Windows-7-8.1)**
 - 📁 **[How to use locally stored .HTML files](https://github.com/fastaddons/GroupSpeedDial/wiki/Opening-local-.HTML-pages-stored-on-drive)**
 - 🐛 **[Known browser bugs](https://github.com/fastaddons/GroupSpeedDial/wiki/Browser-bugs)**
 
