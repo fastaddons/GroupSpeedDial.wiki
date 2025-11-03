@@ -13,6 +13,6 @@ If you've reached a state when you have more groups than you can fit in the grou
 
    ℹ️ *TIP: Folders can have icons and background color, same as groups - see "Visual" and "Background" tabs on the left side.*
 
-### See also:
-- [Organize dials into Groups](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-dials)
-- [Group layouts](https://github.com/fastaddons/GroupSpeedDial/wiki/Group-layouts)
+## See also:
+- 🗂️ [Organize dials into Groups](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-dials)
+- ⏹️ [Group layouts](https://github.com/fastaddons/GroupSpeedDial/wiki/Group-layouts)
