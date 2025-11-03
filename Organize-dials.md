@@ -23,6 +23,6 @@ First step is creating new group, and there is several ways to do it:
 
    ℹ️ *TIP: you can also use "Cut" and "Paste" from the context menu to move dial(s) to a specific place*
 
-### See also:
-- [Organize Groups into Folders (PRO)](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups)
-- [Group layouts](https://github.com/fastaddons/GroupSpeedDial/wiki/Group-layouts)
+## See also:
+- 📂 [Organize Groups into Folders (PRO)](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups)
+- ⏹️ [Group layouts](https://github.com/fastaddons/GroupSpeedDial/wiki/Group-layouts)
