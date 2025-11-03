@@ -81,3 +81,7 @@ It's a great for storing a huge number of dials - but still in their fixed posit
 ![image](https://github.com/user-attachments/assets/45bfb4b9-d8c8-4b11-8276-665ae21fd712)
 
 ℹ️ TIP: make sure increase number of rows once you activate this layout
+
+## See also:
+- 🗂️ [Organize Dials into Groups](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-dials)
+- 📂 [Organize Groups into Folders (PRO)](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups)
