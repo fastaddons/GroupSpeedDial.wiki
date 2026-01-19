@@ -55,3 +55,71 @@ Since attacker that tries to access the encrypted data doesn't receive actual da
 Attacker would have to compute complex hash and submit it to the server to test it.  
 Server API is protected with "leaky bucket" so attacker would be limited to test ~1 password per second (per IP).  
 Additionally, server is running with 1 CPU (1 thread) so testing huge amount of passwords is simply not computationally possible.
+
+# Dials synchronization with E2EE
+Encryption of your dials data before synchronizing them with the server is very similar to the encryption of the shared dials described above.  
+
+Let's look at the real world example, this is a request payload that your browser sends to the server:  
+
+<img width="823" height="524" alt="image" src="https://github.com/user-attachments/assets/8dad30c3-b497-47b0-b1b8-0cdac76c7b06" />
+
+And here is the explanation of individual fields in the payload:  
+
+```JSON
+{
+  "sync": {},
+
+  // As you can see, your groups data have been replaced with dummy dials that explains the E2E encryption feature for the old clients that don't support it
+  "groups": [[
+    0, "E2E", 1, 2, [
+      ["E2E encryption enabled ⚠️", 3, 0, 0, 0, 0, 0, 0, 1, 0, ["Data are encrypted.\nIf you don't see a password prompt, update your Group Speed Dial extension.", 0]],
+      ["More info 🔑", 0, "https://github.com/fastaddons/GroupSpeedDial/wiki/Data-synchronization-with-End%E2%80%90to%E2%80%90End-encryption", 0, [2, "./svg/question.svg", 0, 0, 0, null], 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, [0, 16, 1]],
+    ],
+    [16, 12, false],
+  ]],
+  "metadata": {
+
+    // This indicates that E2E encryption is enabled
+    "e2e": true,
+
+    // Important information about your password:
+    "masterPassword": {
+      "id": 1768809902450,
+      "name": "master password",
+      "options": {
+        // Name of the hashing algorithm used:
+        "hash": "SHA-256",
+        // Hint you provided when setting the master password:
+        "hint": "aaa",
+        // Number of iterations used to derive the key from your password:
+        "iterations": 1000000,
+        // Name of the key derivation function used:
+        "name": "PBKDF2",
+        // Recovery salt:
+        "recoverySalt": [125, 113, 82, 162, 175, 188, 180, 208, 153, 225, 252, 42, 103, 81, 88, 210],
+        // Recovery secret - this the main "CryptoKey" encrypted with your recovery key:
+        "recoverySecret": "W£çbÅ½Ô¦ÓÞC3ÀÁ\u0003¢\u000eÚdÀç Ñ\u0018\u0004ÜNP\u0015£Ê~Tò\nïô",
+        // Salt used to derive the encryption key from your password:
+        "salt": [23, 164, 174, 248, 130, 234, 149, 133, 209, 154, 19, 175, 76, 75, 57, 35],
+        // This is the main "CryptoKey" encrypted with your password:
+        "secret": "Ä3B\n×!Z`ÊÜSi®`7«âH³Ù±\u0001ÎÊØýÚ1L¶O\r",
+      },
+    },
+    
+    "encryptedData": {
+      // These are your actual encrypted dials data, they are encrypted using the randomly generated "CryptoKey" stored as the "secret" field above:
+      "ciphertext": "/6bdHiLB2mO0ehAwx5Q4VDZzcz7KHekwZAsp8c8Ir78E8GO9ok59F5piuTtyYptvT7d5TeXIZvRP4wEucOo4CjLmdAYoa9u+9wr2jso...<truncated a very long line>",
+      // Initialization vector used for the encryption:
+      "iv": [120, 82, 85, 83, 41, 154, 98, 44, 85, 163, 117, 52],
+      // Encoding type - it will be always "1" which means Base64 encoding:
+      "en": 1,
+      // Compression type - it will be always "2" which means DEFLATE compression:
+      "cp": 2,
+    },
+  },
+}
+
+```
+
+## 🚧 Article creation is in progress... 🚧
+
