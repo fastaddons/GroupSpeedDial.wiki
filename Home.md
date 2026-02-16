@@ -27,6 +27,9 @@ By upgrading to PRO, you will further boost your productivity, and you will supp
 - 📁 **[How to use locally stored .HTML files](https://github.com/fastaddons/GroupSpeedDial/wiki/Opening-local-.HTML-pages-stored-on-drive)**
 - 🐛 **[Known browser bugs](https://github.com/fastaddons/GroupSpeedDial/wiki/Browser-bugs)**
 
+## Browser specific setup
+- **[Vivaldi setup](https://github.com/fastaddons/GroupSpeedDial/wiki/Vivaldi-browser-setup)** - how to override New tab / Homepage
+
 ## Information ##
 - 🚩 [Permission justification](https://github.com/fastaddons/GroupSpeedDial/blob/master/PERMISSION_JUSTIFICATION.md)
 - 🔒 [Privacy policy](https://github.com/fastaddons/GroupSpeedDial/blob/master/PRIVACY_POLICY.md)
