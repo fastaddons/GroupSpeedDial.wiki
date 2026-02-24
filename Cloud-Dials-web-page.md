@@ -1,22 +1,27 @@
-If you have created a cloud account, you can access your dials through the "Cloud dials" web page:  
+If you have created a cloud account, you can access your dials through the "Cloud dials" website:  
 https://group-speed-dial.fastaddons.com/cloud/
 
-## Cloud dials page:
-- can be viewed on any browser without installing Group Speed Dial extension
-- **can be used on phones, tablets,** TV and other devices (Android, iOS, Windows or anything else)
-- has limited features - most notably, it can't be edited (it's for viewing only!)
-- by default doesn't have thumbnails - you need to enable Thumbnails synchronization in the extension Options page / Thumbnails
+## Cloud dials page
+The web version of ****Group Speed Dial**** extension is almost identical to the actual extension - you can tell them apart by:
+- the presence of URL in the address bar (in extension it's empty)
+- the cloud icon is blue:
 
-You can tell that you are viewing a Cloud dials page by tab name - it will have "(cloud-dials)" text in it, for example:  
-`Home ("cloud-dials")`.
+<img width="793" height="191" alt="image" src="https://github.com/user-attachments/assets/d2028226-42d5-4bbf-83b0-d8f50d434e33" />
 
-If you want to edit your dials on Android, you need to use [Firefox for Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox).  
-Other Android browsers doesn't support installing extension.  
+## Notable positives and negatives of Cloud dials
+The web version of ****Group Speed Dial**** differs from the installed extension in more ways:
 
-**If you are on desktop, don't use Cloud dials page, but instead, install Group Speed Dial extension for your specific browser:**
-- Firefox: https://addons.mozilla.org/addon/groupspeeddial/
-- Chrome: https://chromewebstore.google.com/detail/groupspeeddial/imfeikbeimbfpmgfkkmjekabdehiiajc
-- Edge: https://microsoftedge.microsoft.com/addons/detail/group-speed-dial/kojjikkbfcjakhlofbjbnlmibabmmcie
+### ✅ Good
+- can be opened in any web-browser without installing ****Group Speed Dial**** extension - including your phone / tablet / TV / etc...
+- it doesn't require any permissions
+
+### ❌ Bad
+- [Live dials](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features#-live-dials) won't work
+- Auto-reload, including thumbnail generator won't work - dials will have to use "Public library" logos
+- Timer dial will work only if the dials page stays opened
+- Recently-closed tabs / Top sites dial won't work
+- several smaller features won't work, for example getting page name or fresh favicon
 
 
-_See also article [How to access dials on Phone](https://github.com/fastaddons/GroupSpeedDial/wiki/Android-Setup,-how-to-access-your-dials-on-your-phone)._
+## See also:
+- 📱 [Android setup - how to access dials on Phone](https://github.com/fastaddons/GroupSpeedDial/wiki/Android-Setup,-how-to-access-your-dials-on-your-phone)
