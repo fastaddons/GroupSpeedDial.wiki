@@ -1,5 +1,13 @@
-## [Firefox for Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox) ###
-Firefox is the only mobile browser where you can install [Group Speed Dial](https://addons.mozilla.org/addon/groupspeeddial/).  
+## Cloud dials page
+Group Speed Dial now works in any web-browser, even in your phone.  
+Simply visit your Cloud Dials wepage:  
+https://group-speed-dial.fastaddons.com/cloud/
+
+There is only few limitations - mainly "Live dials" and "Thumbnail generator" (including Auto-reload) won't work.  
+More info here: [☁ Cloud Dials web page](https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page)
+
+## Firefox for Android
+[Firefox for Android](https://play.google.com/store/apps/details?id=org.mozilla.firefox) is the only mobile browser where you can install full [Group Speed Dial](https://addons.mozilla.org/addon/groupspeeddial/).  
 However, Firefox doesn't [allow overriding New tab](https://bugzilla.mozilla.org/show_bug.cgi?id=1871632) page yet.  
 But you can create shortcut on your homepage:  
 
@@ -24,3 +32,8 @@ This will synchronize your desktop dials to the cloud.
 
 More info about cloud dials page can be found here:  
 https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page
+
+
+## See also:
+- ☁ [Cloud Dials web page](https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page)
+- 🌩️ [Fixing broken "Cloud dials" webpage](https://github.com/fastaddons/GroupSpeedDial/wiki/Fixing-broken-%22Cloud-dials%22-webpage)
