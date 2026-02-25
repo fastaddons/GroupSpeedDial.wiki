@@ -13,9 +13,7 @@ Older versions doesn't know how to decrypt your data, so they will show you only
 <img width="613" height="271" alt="e2ee_dummy_data" src="https://github.com/user-attachments/assets/3d719d8b-f698-482c-b41e-d10f5201336c" />
 
 ### This can happen if:  
-- if you are visiting [Cloud Dials](https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page) website - **this is a temporary problem**, I'm working on new version of Cloud Dials that will support E2EE and all other new features. It should be released in January/February 2026.
-
-- if the Group Speed Dial 29.0 wasn't released yet for your browser - this is also a temporary problem, the new version should be approved for the Firefox and Chrome stores in the upcoming days
+- if you are visiting "old" [Cloud Dials](https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page) website - simple page reload should fix that (new Cloud Dials page was released, but your browser may have cached the old one)
 
 - if you are running Windows 7/8.1 and you are using Firefox ESR 115 - sadly, my addon no longer works on this version of Firefox. The minimum supported version is Firefox ESR 140. You will have to upgrade or change your operating system, or disable E2EE on the device where you were able to enable it.
 
