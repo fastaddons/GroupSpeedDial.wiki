@@ -34,5 +34,5 @@ This can be a huge problem, so pay attention when setting up a new password and 
 
 # Implementation details
 If you are interested in how the encryption works under the hood, read this article:  
-- 🗂️ [Encryption details for shared dials/groups and E2EE](https://github.com/fastaddons/GroupSpeedDial/wiki/Encryption-details)
+- 🗂️ [Encryption details for shared dials/groups and E2EE](https://github.com/fastaddons/GroupSpeedDial/wiki/Encryption-details#dials-synchronization-with-e2ee)
 
