@@ -45,3 +45,8 @@ If you don't see the "Undo last change" in the menu, click the "History / backup
 It will open small window where you can see all recent changes.
 
 NOTE: after you revert your dials to the previous state, these reverted dials will be automatically synchronized to the cloud account.
+
+
+## See also:
+- ✅ [Activating PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/Activating-PRO-version)
+
