@@ -1,3 +1,15 @@
+## Changing the group layout ##
+To edit current group layout, for example to change number of rows / columns / dials size, you need to open **Edit group** window:
+1. right click group name
+2. select `Edit group`:  
+    
+    <img width="401" height="312" alt="image" src="https://github.com/user-attachments/assets/a8a15e62-bb93-4c1f-93b3-e1a3f53a2aca" />
+
+This will open `Edit group` window:
+
+<img width="594.75" height="533.65" alt="edit_group" src="https://github.com/user-attachments/assets/915bb475-0d6e-401c-bee0-7c189329dc5d" />
+
+
 ## Two types of layouts
 There is total of 8 layouts in Group Speed Dial, but they can be divided into two main categories:
 - **fixed layouts** - will keep your dials in their place, even if you add or remove dials (it's like clearing cells in Excel sheet).  
