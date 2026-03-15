@@ -29,3 +29,4 @@ First step is creating new group, and there is several ways to do it:
 ## See also:
 - 📂 [Organize Groups into Folders (PRO)](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups)
 - ⏹️ [Group layouts](https://github.com/fastaddons/GroupSpeedDial/wiki/Group-layouts)
+- ⌨️ [Keyboard Shotcuts](https://github.com/fastaddons/GroupSpeedDial/wiki/Keyboard-Shotcuts)
