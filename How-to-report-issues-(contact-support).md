@@ -6,7 +6,7 @@ If you found a bug in the **Group Speed Dial**, or if you are looking for a supp
 
 3. new modal window will open - here click the `Send e-mail` button:
 
-    <img width="905" height="587" alt="image" src="https://github.com/user-attachments/assets/38de483f-6114-465b-baa0-788374404898" />
+    <img alt="image" src="https://github.com/user-attachments/assets/38de483f-6114-465b-baa0-788374404898" />
 
 4. your email client will open with some pre-filled information about your Group Speed Dial.  
 
