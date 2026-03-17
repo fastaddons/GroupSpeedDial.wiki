@@ -6,7 +6,7 @@ The web version of ****Group Speed Dial**** extension is almost identical to the
 - the presence of URL in the address bar (in extension it's empty)
 - the cloud icon is blue:
 
-<img width="793" height="191" alt="image" src="https://github.com/user-attachments/assets/d2028226-42d5-4bbf-83b0-d8f50d434e33" />
+<img alt="image" src="https://github.com/user-attachments/assets/d2028226-42d5-4bbf-83b0-d8f50d434e33" />
 
 ## Notable positives and negatives of Cloud dials
 The web version of ****Group Speed Dial**** differs from the installed extension in more ways:
