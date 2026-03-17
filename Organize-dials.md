@@ -17,7 +17,7 @@ First step is creating new group, and there is several ways to do it:
    ℹ️ *TIP: you can also right click any dial and press `s` key to (de)activate "Select dials" mode* 
 1. select dials by clicking them (try also holding the left mouse button to select multiple dials at once)
     
-    <img width="616" height="327" alt="image" src="https://github.com/user-attachments/assets/5f7b1364-294f-48b2-85c7-2458fa04916c" />
+    <img alt="image" src="https://github.com/user-attachments/assets/5f7b1364-294f-48b2-85c7-2458fa04916c" />
 
 1. to select All / None, right click anywhere, and use **Select all** or **Select none** option
 1. once you have selected dials, right click one of them and selected **Move to group**:
