@@ -11,7 +11,7 @@ More info here: [☁ Cloud Dials web page](https://github.com/fastaddons/GroupSp
 However, Firefox doesn't [allow overriding New tab](https://bugzilla.mozilla.org/show_bug.cgi?id=1871632) page yet.  
 But you can create shortcut on your homepage:  
 
-<img width="480" height="828" alt="tutorial_add_to_shortcuts" src="https://github.com/user-attachments/assets/3c86f056-ab92-4915-8b28-64bac94caa77" />
+<img alt="tutorial_add_to_shortcuts" src="https://github.com/user-attachments/assets/3c86f056-ab92-4915-8b28-64bac94caa77" />
 
 ---
 This will create shortcut on your home page:
