@@ -14,7 +14,7 @@ But once you login back to your account, all your data will be re-downloaded.
 1. click the "Lock" icon
 2. select "Clear cookies and site data...":  
 
-<img width="635" height="179" alt="image" src="https://github.com/user-attachments/assets/5854006b-c372-4f15-8faf-71845a3f2f85" />
+<img alt="image" src="https://github.com/user-attachments/assets/5854006b-c372-4f15-8faf-71845a3f2f85" />
 
 3. refresh page - (press `Ctrl + R` or `F5` key)
 
@@ -23,7 +23,7 @@ But once you login back to your account, all your data will be re-downloaded.
 chrome://settings/content/siteDetails?site=https%3A%2F%2Fgroup-speed-dial.fastaddons.com
 2. click "Delete data" button:  
 
-<img width="1093" height="306" alt="image" src="https://github.com/user-attachments/assets/ef0d6341-6452-49fe-ab1a-c5c1930e3eae" />
+<img alt="image" src="https://github.com/user-attachments/assets/ef0d6341-6452-49fe-ab1a-c5c1930e3eae" />
 
 
 
