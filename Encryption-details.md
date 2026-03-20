@@ -125,6 +125,8 @@ And here is the explanation of individual fields in the payload:
 - your data are encrypted using randomly generated `CryptoKey` (a 256 bits long AES-GCM key)
 - this key is stored locally on the disk - in the `IndexedDB`, this way you don't have to re-enter your password every time your data synchronizes
 - your password is never stored anywhere - it's used only to (un)wrap the main `CryptoKey` (if it's missing) from the "secret" field
-- the main `CryptoKey` is encrypted and stored twice - once with your password (stored in "secret" field) and once with the random 56 digits long "Recovery key" (stored in "recoverySecret" field)
-- if you change your password, new `CryptoKey` is created and your data are re-encrypted using this new key
-
+- the main `CryptoKey` is encrypted and stored twice:
+    - once with your password, then stored in the `secret` field
+    - once with a random 56 digits long "Recovery key", then stored in the `recoverySecret` field
+- if you change your password, new `CryptoKey` is created and your data are re-encrypted using this key
+    - this means you will be prompted to enter your password on your other devices as they will fail to decrypt the data (using old `CryptoKey`)
