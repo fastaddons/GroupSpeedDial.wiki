@@ -2,7 +2,7 @@
 
 ### Group Speed Dial defines 4 global shortcuts:
 - `F4` (in Firefox) / `Alt + 1` (in Chrome) - open dials page
-- `Alt + O` - open extension popup
+- `Alt + O` - open extension popup - with focus in "Search" field
 - `Alt + R` - open Edit group (works only on dials page)
 - `Ctrl + Shift + F` - open "Search for dial" window (works only on dials page)
 
