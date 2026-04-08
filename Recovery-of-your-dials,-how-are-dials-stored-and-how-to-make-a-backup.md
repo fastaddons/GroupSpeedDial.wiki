@@ -16,7 +16,7 @@ Why? Browsers uses complex databases to store all addons data (including thumbna
 Each device has a local backups which can be used to undo any recent change.  
 This is the best and easiest solution for most problems. You can access it from the dials page main menu:  
 
-![image](https://github.com/user-attachments/assets/02a7a370-32e8-4072-8c47-fae3c1f30c06)
+<img alt="history_backup" src="https://github.com/user-attachments/assets/36c7240c-d233-4730-8587-8c60e1996648" />
 
 ## Recovery after performing "Firefox Reset" (sometimes called "Refresh Firefox") ##
 [Resetting Firefox](https://support.mozilla.org/kb/refresh-firefox-reset-add-ons-and-settings) is often recommended as a fix for various issues with Firefox. And usually it helps because it creates new Firefox profile and copies some essential data to it from your old profile. This however doesn't include addons data.  
