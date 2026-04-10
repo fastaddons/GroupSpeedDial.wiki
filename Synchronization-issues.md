@@ -49,4 +49,4 @@ NOTE: after you revert your dials to the previous state, these reverted dials wi
 
 ## See also:
 - ✅ [Activating PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/Activating-PRO-version)
-
+- ✉️ [Reporting bugs / contact support](https://github.com/fastaddons/GroupSpeedDial/wiki/How-to-report-issues-(contact-support))
