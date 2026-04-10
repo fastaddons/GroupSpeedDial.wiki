@@ -1,4 +1,4 @@
-## Introduction
+## Welcome to the `Group Speed Dial` documentation!
 🔴 **[Introduction video on YouTube (2:30)](https://www.youtube.com/watch?v=mgAJTjrcIRI)** will show you main features.  
 💻 Install **Group Speed Dial** to your favorite browser: [Firefox](https://addons.mozilla.org/addon/groupspeeddial/) / [Edge](https://microsoftedge.microsoft.com/addons/detail/group-speed-dial/kojjikkbfcjakhlofbjbnlmibabmmcie) / [Chrome (Brave, Vivaldi, Opera)](https://chromewebstore.google.com/detail/groupspeeddial/imfeikbeimbfpmgfkkmjekabdehiiajc) or use the Web version [Cloud dials](https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page) (requires cloud account).
 
