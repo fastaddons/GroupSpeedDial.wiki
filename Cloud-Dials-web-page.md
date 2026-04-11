@@ -22,6 +22,11 @@ The web version of ****Group Speed Dial**** differs from the installed extension
 - Recently-closed tabs / Top sites dial won't work
 - several smaller features won't work, for example getting page name or fresh favicon
 
+## 🧩 Installing extension
+To get the best out of **Group Speed Dial**, install it to your browser from Add-ons/Web-extensions store:  
+- [Firefox Add-ons store](https://addons.mozilla.org/addon/groupspeeddial/)
+- [Edge Add-ons store](https://microsoftedge.microsoft.com/addons/detail/group-speed-dial/kojjikkbfcjakhlofbjbnlmibabmmcie)
+- [Chrome Web Store (also for Brave, Vivaldi, Opera)](https://chromewebstore.google.com/detail/groupspeeddial/imfeikbeimbfpmgfkkmjekabdehiiajc)
 
 ## See also:
 - 📱 [Android setup - how to access dials on Phone](https://github.com/fastaddons/GroupSpeedDial/wiki/Android-Setup,-how-to-access-your-dials-on-your-phone)
