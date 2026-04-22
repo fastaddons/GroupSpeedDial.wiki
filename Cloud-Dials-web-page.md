@@ -30,3 +30,4 @@ To get the best out of **Group Speed Dial**, install it to your browser from Add
 
 ## See also:
 - 📱 [Android setup - how to access dials on Phone](https://github.com/fastaddons/GroupSpeedDial/wiki/Android-Setup,-how-to-access-your-dials-on-your-phone)
+- 🌩️ [Fixing broken "Cloud dials" page](https://github.com/fastaddons/GroupSpeedDial/wiki/Fixing-broken-Cloud-Dials-webpage)
