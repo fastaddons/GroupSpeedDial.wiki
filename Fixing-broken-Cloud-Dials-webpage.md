@@ -28,8 +28,12 @@ chrome://settings/content/siteDetails?site=https%3A%2F%2Fgroup-speed-dial.fastad
 
 
 ## Last resort solution
-If nothing else helps, you can always use the "old Cloud dials" page:  
+If nothing else helps, you can use the "old Cloud dials" page:  
 https://group-speed-dial.fastaddons.com/cloud_legacy/
 
 This cloud page is based on the old 24.7 version which doesn't support new features and is not editable.  
 But it's built using simpler technologies so it should run even on older/broken browsers.
+
+
+## See also:
+- 🧩 [Install extension instead of using Cloud Dials webpage](https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page#-installing-extension)
