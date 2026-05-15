@@ -1,3 +1,7 @@
+ℹ️ NOTE: before we continue, note that Cloud Dials webpage is meant to be used only on browsers, where you can't install the full Group Speed Dial extension (like mobile phones and tablets), [more info in "Cloud Dials web page" article](https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page).
+
+---
+
 If you visited "Cloud Dials" webpage and it's completely empty or with an error message, it may be temporarily broken.  
 To fix it, try these solutions:
 
