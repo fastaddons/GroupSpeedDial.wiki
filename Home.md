@@ -28,6 +28,7 @@ By upgrading to PRO, you will further boost your productivity, and you will supp
 - 🪟 **[Windows 7/8.1 users](https://github.com/fastaddons/GroupSpeedDial/wiki/Users-of-unsupported-Windows-7-8.1)**
 - 📁 **[How to use locally stored .HTML files](https://github.com/fastaddons/GroupSpeedDial/wiki/Opening-local-.HTML-pages-stored-on-drive)**
 - 🐛 **[Known browser bugs](https://github.com/fastaddons/GroupSpeedDial/wiki/Browser-bugs)**
+- 🪲 **[Debug options](https://github.com/fastaddons/GroupSpeedDial/wiki/Debug-options)**
 - ✉️ **[Reporting bugs / contact support](https://github.com/fastaddons/GroupSpeedDial/wiki/How-to-report-issues-(contact-support))**
 
 ## Browser specific setup
