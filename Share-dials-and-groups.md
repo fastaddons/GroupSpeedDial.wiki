@@ -12,7 +12,7 @@ Once you selected what you needed, click the footer to reveal the `Share dials` 
 Here, you can:  
 - merge all selected dials from all groups into a single list
 - name the list
-- protect it with password
+- protect it with password ([encryption details](https://github.com/fastaddons/GroupSpeedDial/wiki/Encryption-details))
 
 <img alt="image" src="https://github.com/user-attachments/assets/23d119c6-7271-4a59-a4d2-5eb38aefb65b" />
 <br><br>
@@ -30,3 +30,8 @@ But once you install it, you will be able to import one or all groups from the m
 
 <img alt="image" src="https://github.com/user-attachments/assets/31c5eb3d-aebb-4047-b19d-355b8cbf866b" />
 
+
+## See also:
+- 🔐 [E2EE - End to End encryption details](https://github.com/fastaddons/GroupSpeedDial/wiki/Encryption-details)
+- 🗂️ [Organize dials into Groups](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-dials)
+- ⏹️ [Group layouts](https://github.com/fastaddons/GroupSpeedDial/wiki/Group-layouts)
