@@ -8,7 +8,7 @@ After you click the `Select dials` button, choose which ****dials**** or ****gro
 <img alt="image" src="https://github.com/user-attachments/assets/9a208bcf-22f6-4a91-ad88-e0f4951ab35d" />
 <br><br>
 
-Once you selected what you needed, click the footer again to reveal `Share dials` windows again.  
+Once you selected what you needed, click the footer to reveal the `Share dials` windows again.  
 Here, you can:  
 - merge all selected dials from all groups into a single list
 - name the list
@@ -23,3 +23,10 @@ If you are ready, click the `Create shared link` button to create shared dials l
 
 ℹ️ TIP: you can manage your shared links on the web:  
 https://group-speed-dial.fastaddons.com/shared_links
+
+## Importing shared groups
+The shared link can be opened without having Group Speed Dial extension installed.  
+But once you install it, you will be able to import one or all groups from the main menu or share menu:  
+
+<img alt="image" src="https://github.com/user-attachments/assets/31c5eb3d-aebb-4047-b19d-355b8cbf866b" />
+
