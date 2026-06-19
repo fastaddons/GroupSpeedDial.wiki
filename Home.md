@@ -39,3 +39,5 @@ By upgrading to PRO, you will further boost your productivity, and you will supp
 - 🚩 [Permission justification](https://github.com/fastaddons/GroupSpeedDial/blob/master/PERMISSION_JUSTIFICATION.md)
 - 🔒 [Privacy policy](https://github.com/fastaddons/GroupSpeedDial/blob/master/PRIVACY_POLICY.md)
 - 🕑 [Changelog](https://addons.mozilla.org/firefox/addon/groupspeeddial/versions/)
+- 🔐 [E2EE - Data synchronization with End‐to‐End encryption](https://github.com/fastaddons/GroupSpeedDial/wiki/Data-synchronization-with-End%E2%80%90to%E2%80%90End-encryption)
+- 🔑 [E2EE implementation details](https://github.com/fastaddons/GroupSpeedDial/wiki/Encryption-details#dials-synchronization-with-e2ee)
