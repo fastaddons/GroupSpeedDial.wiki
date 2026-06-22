@@ -7,15 +7,15 @@ By upgrading to PRO, you will further boost your productivity, and you will supp
 - ✅ **[Activating PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/Activating-PRO-version) - by linking your account with Patreon**
 - 📈 **[List of PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features)**
 
-## Tips and tricks ##
-- 🗂️ **[Organize dials into groups](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-dials)**
-- 📂 **[Organize groups into folders (PRO)](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups)**
-- ⌨️ **[Keyboard shortcuts](https://github.com/fastaddons/GroupSpeedDial/wiki/Keyboard-Shotcuts)**
-
 ## How to: ##
 - 💾 **[Backup dials data](https://github.com/fastaddons/GroupSpeedDial/wiki/Backup-dials-data)**
 - 📦 **[Move dials to new PC/browser](https://github.com/fastaddons/GroupSpeedDial/wiki/Moving-data-to-a-new-device-or-browser)**
+- 🗂️ **[Organize dials into groups](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-dials)**
+- 📂 **[Organize groups into folders (PRO)](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups)**
+
+## Tips and tricks ##
 - 🔗 **[Share dials and groups](https://github.com/fastaddons/GroupSpeedDial/wiki/Share-dials-and-groups)**
+- ⌨️ **[Keyboard shortcuts](https://github.com/fastaddons/GroupSpeedDial/wiki/Keyboard-Shotcuts)**
 
 ## Cloud dials and Android  ##
 - ☁ **[Cloud dials web-page](https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page)** - allows you to access your dials everywhere - even on your phone / tablet.
