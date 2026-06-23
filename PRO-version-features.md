@@ -87,6 +87,19 @@ Backup or synchronize your "Options page settings" between your devices:
 
 ![options_sync](https://github.com/user-attachments/assets/eca94707-b45e-4d8a-ad71-9ddc63eb8e05)
 
+# ↗️ Higher server limits
+Number of dials synchronized with the server is unlimited for everybody, but thumbnails synchronization uses following quotas:  
+Free version: 1000 images, up to 40MB (in total size)  
+PRO version: 2500 images, up to 100MB  
+Enterprise version: 5000 images, up to 200MB  
+
+Cloud thumbnails generator (Cloud reload) uses following quotas per day:  
+Free version: 0  
+PRO version: 36  
+Enterprise version: 144  
+
+You can check your [daily Cloud reload usage here](https://group-speed-dial.fastaddons.com/reloads_cloud).
+
 ***
 
 # 💳 All these features for a monthly/yearly payment???
