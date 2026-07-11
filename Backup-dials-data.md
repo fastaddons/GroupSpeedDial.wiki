@@ -11,6 +11,8 @@ Plus you will be able to access your dials through [Cloud Dials page](https://gi
 As you can read in the [privacy policy](https://github.com/fastaddons/privacy_policy), I'm not sharing any users data with any 3rd party.  
 The cloud server is hosted at a professional Europe VPS provider [Tilaa](https://www.tilaa.com/en/about-tilaa) in Netherlands.
 
+ℹ️ *TIP: You can [enable End-to-End encryption](https://github.com/fastaddons/GroupSpeedDial/wiki/Data-synchronization-with-End%E2%80%90to%E2%80%90End-encryption) for absolute privacy, just don't forget your password!*
+
 ***
 
 # 💾 Manually by exporting your dials data to a file
