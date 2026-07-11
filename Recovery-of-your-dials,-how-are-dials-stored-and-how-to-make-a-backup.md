@@ -54,3 +54,7 @@ You can then use this file to import your data in any supported browser.
 ## Recovery from old HDD/SSD extracted from broken device ##
 As mentioned before, it's best to restore whole Firefox / Chrome profile. That will restore all data.  
 To find current profile folder in Firefox, visit "about:profiles" page.
+
+## See also:
+- 💾 [Backup dials data](https://github.com/fastaddons/GroupSpeedDial/wiki/Backup-dials-data)
+- 🔐 [E2EE - Data synchronization with End‐to‐End encryption](https://github.com/fastaddons/GroupSpeedDial/wiki/Data-synchronization-with-End%E2%80%90to%E2%80%90End-encryption)
