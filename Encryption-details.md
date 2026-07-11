@@ -130,3 +130,6 @@ And here is the explanation of individual fields in the payload:
     - once with a random 56 digits long "Recovery key", then stored in the `recoverySecret` field
 - if you change your password, new `CryptoKey` is created and your data are re-encrypted using this key
     - this means you will be prompted to enter your password on your other devices as they will fail to decrypt the data (using old `CryptoKey`)
+
+## See also:
+- 🔐 [E2EE - Data synchronization with End‐to‐End encryption](https://github.com/fastaddons/GroupSpeedDial/wiki/Data-synchronization-with-End%E2%80%90to%E2%80%90End-encryption)
