@@ -35,7 +35,8 @@ By upgrading to PRO, you will further boost your productivity, and you will supp
 - ✉️ **[Reporting bugs / contact support](https://github.com/fastaddons/GroupSpeedDial/wiki/How-to-report-issues-(contact-support))**
 
 ## Browser specific setup
-- **[Vivaldi setup](https://github.com/fastaddons/GroupSpeedDial/wiki/Vivaldi-browser-setup)** - how to override New tab / Homepage
+- ✌️ **[Vivaldi setup](https://github.com/fastaddons/GroupSpeedDial/wiki/Vivaldi-browser-setup)** - how to override New tab / Homepage
+- ⭕ **[Opera setup](https://github.com/fastaddons/GroupSpeedDial/wiki/Opera-setup)** - and why it's so broken!
 
 ## Information ##
 - 🚩 [Permission justification](https://github.com/fastaddons/GroupSpeedDial/blob/master/PERMISSION_JUSTIFICATION.md)
