@@ -48,3 +48,4 @@ NOTE: after you revert your dials to the previous state, these reverted dials wi
 ## See also:
 - ✅ [Activating PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/Activating-PRO-version)
 - ✉️ [Reporting bugs / contact support](https://github.com/fastaddons/GroupSpeedDial/wiki/How-to-report-issues-(contact-support))
+- 🔐 [E2EE - Data synchronization with End‐to‐End encryption](https://github.com/fastaddons/GroupSpeedDial/wiki/Data-synchronization-with-End%E2%80%90to%E2%80%90End-encryption)
