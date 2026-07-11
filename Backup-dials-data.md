@@ -46,3 +46,7 @@ Automatic backups can be created in any directory on your disk (for example one 
 Additionally, Chrome will likely "forget" the permission and will re-prompt you when the automatic backup is scheduled:
 
 <img alt="missing_permission" src="https://github.com/user-attachments/assets/69e9ec39-2663-4bb5-8f3a-af362941d030" />
+
+## See also:
+- 🛟 [Recovery of lost dials](https://github.com/fastaddons/GroupSpeedDial/wiki/Recovery-of-your-dials,-how-are-dials-stored-and-how-to-make-a-backup)
+- 🔐 [E2EE - Data synchronization with End‐to‐End encryption](https://github.com/fastaddons/GroupSpeedDial/wiki/Data-synchronization-with-End%E2%80%90to%E2%80%90End-encryption)
