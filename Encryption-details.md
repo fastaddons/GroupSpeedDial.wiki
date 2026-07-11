@@ -56,6 +56,8 @@ Attacker would have to compute complex hash and submit it to the server to test 
 Server API is protected with "leaky bucket" so attacker would be limited to test ~1 password per second (per IP).  
 Additionally, server is running with 1 CPU (1 thread) so testing huge amount of passwords is simply not computationally possible.
 
+---
+
 # Dials synchronization with E2EE
 End-to-End encryption in the dials synchronizing is very similar to the shared dials encryption described above (it uses the same encryption library).  
 
