@@ -17,6 +17,7 @@ By upgrading to PRO, you will further boost your productivity, and you will supp
 - 🔗 **[Share dials and groups](https://github.com/fastaddons/GroupSpeedDial/wiki/Share-dials-and-groups)**
 - ⌨️ **[Keyboard shortcuts](https://github.com/fastaddons/GroupSpeedDial/wiki/Keyboard-Shotcuts)**
 - 📦 **[Archive groups (PRO)](https://github.com/fastaddons/GroupSpeedDial/wiki/Archive-groups)**
+- ⚡ **[Automated actions (PRO) - automate clicks after page load](https://github.com/fastaddons/GroupSpeedDial/wiki/Automated-Actions)**
 - 🏠 **[Change your default Home group (at work)](https://github.com/fastaddons/GroupSpeedDial/wiki/Change-your-default-%22Home%22-group-(at-work))**
 
 ## Cloud dials and Android  ##
