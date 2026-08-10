@@ -45,3 +45,4 @@ By upgrading to PRO, you will further boost your productivity, and you will supp
 - 🕑 [Changelog](https://addons.mozilla.org/firefox/addon/groupspeeddial/versions/)
 - 🔐 [E2EE - Data synchronization with End‐to‐End encryption](https://github.com/fastaddons/GroupSpeedDial/wiki/Data-synchronization-with-End%E2%80%90to%E2%80%90End-encryption)
 - 🔑 [E2EE implementation details](https://github.com/fastaddons/GroupSpeedDial/wiki/Encryption-details#dials-synchronization-with-e2ee)
+- 🔄️ [How "Refresh image" (thumbnail generator) works](https://github.com/fastaddons/GroupSpeedDial/wiki/Refresh-image-%E2%80%90-thumbnail-generator)
