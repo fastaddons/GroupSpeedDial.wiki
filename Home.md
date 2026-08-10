@@ -14,6 +14,7 @@ By upgrading to PRO, you will further boost your productivity, and you will supp
 - 📂 **[Organize groups into folders (PRO)](https://github.com/fastaddons/GroupSpeedDial/wiki/Organize-groups)**
 
 ## Tips and tricks ##
+- 🔐 **[Lock and hide your secret group](https://github.com/fastaddons/GroupSpeedDial/wiki/Lock-and-hide-your-secret-group)**
 - 🔗 **[Share dials and groups](https://github.com/fastaddons/GroupSpeedDial/wiki/Share-dials-and-groups)**
 - ⌨️ **[Keyboard shortcuts](https://github.com/fastaddons/GroupSpeedDial/wiki/Keyboard-Shotcuts)**
 - 📦 **[Archive groups (PRO)](https://github.com/fastaddons/GroupSpeedDial/wiki/Archive-groups)**
