@@ -41,9 +41,13 @@ By upgrading to PRO, you will further boost your productivity, and you will supp
 - ⭕ **[Opera setup](https://github.com/fastaddons/GroupSpeedDial/wiki/Opera-setup)** - and why it's so broken!
 
 ## Information ##
-- 🚩 [Permission justification](https://github.com/fastaddons/GroupSpeedDial/blob/master/PERMISSION_JUSTIFICATION.md)
-- 🔒 [Privacy policy](https://github.com/fastaddons/GroupSpeedDial/blob/master/PRIVACY_POLICY.md)
-- 🕑 [Changelog](https://addons.mozilla.org/firefox/addon/groupspeeddial/versions/)
+- ⏹️ [Group layouts](https://github.com/fastaddons/GroupSpeedDial/wiki/Group-layouts)
 - 🔐 [E2EE - Data synchronization with End‐to‐End encryption](https://github.com/fastaddons/GroupSpeedDial/wiki/Data-synchronization-with-End%E2%80%90to%E2%80%90End-encryption)
 - 🔑 [E2EE implementation details](https://github.com/fastaddons/GroupSpeedDial/wiki/Encryption-details#dials-synchronization-with-e2ee)
 - 🔄️ [How "Refresh image" (thumbnail generator) works](https://github.com/fastaddons/GroupSpeedDial/wiki/Refresh-image-%E2%80%90-thumbnail-generator)
+
+## About ##
+- 🚩 [Permission justification](https://github.com/fastaddons/GroupSpeedDial/blob/master/PERMISSION_JUSTIFICATION.md)
+- 🔒 [Privacy policy](https://github.com/fastaddons/GroupSpeedDial/blob/master/PRIVACY_POLICY.md)
+- 🕑 [Changelog](https://addons.mozilla.org/firefox/addon/groupspeeddial/versions/)
+- 👨‍💻 [Author: Juraj Mäsiar (Slovakia)](https://www.patreon.com/fastaddons/about)
