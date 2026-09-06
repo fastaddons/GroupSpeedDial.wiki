@@ -14,9 +14,9 @@ If you have a "special" group, maybe full of corn 🌽, and you want to hide it 
 
     <img alt="image" src="https://github.com/user-attachments/assets/cbb3f861-4456-4ed4-938a-0906daa91c65" />
 
-## Unlocking a group
+## Unlocking (hidden) group
 Once you try to open a locked group, you will be prompted to enter your password - and if it's correct, group will be unlocked.  
-However, if your group is also hidden (using the `Hide group when locked` option), you will have to use the main menu / `Master password` / `Unlock`:
+However, **if your group is also hidden** (using the `Hide group when locked` option), you will have to use the main menu / `Master password` / `Unlock`:
 
 <img alt="image" src="https://github.com/user-attachments/assets/54637e73-9d1d-496c-8236-c69b35af1428" />
 
@@ -29,4 +29,8 @@ You can use the main menu again (`Master password` / `Lock now`), or you can rig
 ## Note
 - locked group content is excluded from search
 - restarting browser locks all groups
-- locked group content is not encrypted, skilled programmer will be to overcome the lock (but not reveal the password, as only it's `hash` is stored)
+- locked group content is not encrypted, skilled programmer will be to overcome the lock (but not reveal your password, as only the passwords `hash` is stored)
+
+
+## See also:
+- 🔑 [Encryption implementation details](https://github.com/fastaddons/GroupSpeedDial/wiki/Encryption-details)
