@@ -8,7 +8,7 @@
 
         <img alt="image" src="https://github.com/user-attachments/assets/6b65b85d-b85b-492c-a433-cfe80fa34765" />
 
-    - if you see here "Login/create account", click it - it will open login page
+    - if you see here "Login/create account", click it, then check step 4. below
 
         <img alt="image" src="https://github.com/user-attachments/assets/f1e1ef40-17fe-446b-aa6b-6873e1754452" />
 
