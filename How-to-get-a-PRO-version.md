@@ -11,6 +11,8 @@ https://www.patreon.com/fastaddons
 
     <img alt="image" src="https://github.com/user-attachments/assets/9f49259b-c63e-423c-8d1d-520f433a1dc9" />
 
+4. follow Patreon steps - you'll need to create Patreon account and add a payment method
+
 **Thank you for supporting my work!**
 
 
