@@ -1,4 +1,4 @@
-## Firefox data collection consent
+## What is data collection consent?
 
 Firefox [recently announced](https://blog.mozilla.org/addons/2025/10/23/data-collection-consent-changes-for-new-firefox-extensions/) new `data collection consent` warning popups, that add-ons needs to display, it they work with sensitive information.  
 
