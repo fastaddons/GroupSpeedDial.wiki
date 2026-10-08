@@ -49,5 +49,6 @@ By upgrading to PRO, you will further boost your productivity, and you will supp
 ## About ##
 - 🚩 [Permission justification](https://github.com/fastaddons/GroupSpeedDial/blob/master/PERMISSION_JUSTIFICATION.md)
 - 🔒 [Privacy policy](https://github.com/fastaddons/GroupSpeedDial/blob/master/PRIVACY_POLICY.md)
+- ⚠️ [Firefox data collection](https://github.com/fastaddons/GroupSpeedDial/wiki/Firefox-data-collection)
 - 🕑 [Changelog](https://addons.mozilla.org/firefox/addon/groupspeeddial/versions/)
 - 👨‍💻 [Author: Juraj Mäsiar (Slovakia)](https://www.patreon.com/fastaddons/about)
