@@ -1,0 +1,28 @@
+## Firefox data collection consent
+
+Firefox [recently announced](https://blog.mozilla.org/addons/2025/10/23/data-collection-consent-changes-for-new-firefox-extensions/) new `data collection consent` warning popups, that add-ons needs to display, it they work with sensitive information.  
+
+This is great for the user privacy, because you know which data can addon transmit out of your device!
+
+## Why `Group Speed Dial` needs `browsingActivity` permission?
+My speed dial stores your URLs, and if you enable synchronization with my cloud server, your dials data will be transmitted out of your PC.  
+
+This falls under the  `browsingActivity` section:  
+https://extensionworkshop.com/documentation/develop/firefox-builtin-data-consent/
+
+<img alt="image" src="https://github.com/user-attachments/assets/d03b09ed-25d4-49b5-abc6-160c2328ceb7" />
+
+## Example prompt
+<img alt="image" src="https://github.com/user-attachments/assets/a3e6bdc4-4306-4b3b-8fe7-8d7396da0352" />
+
+## What does this mean for me as user
+Nothing is changing!  
+If you don't create cloud account, your dials data stays in your PC.  
+If you create cloud account and enable dials synchronization, your dials data will be transmitted to my server - but nobody else can access it (see [privacy policy](https://github.com/fastaddons/GroupSpeedDial/blob/master/PRIVACY_POLICY.md)).  
+If you enable [E2E encryption](https://github.com/fastaddons/GroupSpeedDial/wiki/Data-synchronization-with-End%E2%80%90to%E2%80%90End-encryption) your data will be encrypted before uploading to server, thus completely private!
+
+
+## See also:
+- 🚩 [Permission justification](https://github.com/fastaddons/GroupSpeedDial/blob/master/PERMISSION_JUSTIFICATION.md)
+- 🔒 [Privacy policy](https://github.com/fastaddons/GroupSpeedDial/blob/master/PRIVACY_POLICY.md)
+- 👨‍💻 [Author: Juraj Mäsiar (Slovakia)](https://www.patreon.com/fastaddons/about)
