@@ -1,4 +1,4 @@
-After [purchasing yearly / monthly subscription on Patreon](https://www.patreon.com/fastaddons), you need to **link your Patreon account with Group Speed Dial cloud account**:
+After [purchasing yearly / monthly subscription on](https://github.com/fastaddons/GroupSpeedDial/wiki/How-to-get-a-PRO-version) [Patreon](https://www.patreon.com/fastaddons), you need to **link your Patreon account with Group Speed Dial cloud account**:
 
 ## If you don't have a cloud account yet
 1. open login page:  
@@ -23,5 +23,6 @@ admin@fastaddons.com
 
 
 ## See also:
+- 📈 [List of PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features)
 - 🔄 [Synchronization issues](https://github.com/fastaddons/GroupSpeedDial/wiki/Synchronization-issues)
 
