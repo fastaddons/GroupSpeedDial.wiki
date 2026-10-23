@@ -24,5 +24,6 @@ admin@fastaddons.com
 
 ## See also:
 - 📈 [List of PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features)
+- ⚡ [How to get a PRO version](https://github.com/fastaddons/GroupSpeedDial/wiki/How-to-get-a-PRO-version)
 - 🔄 [Synchronization issues](https://github.com/fastaddons/GroupSpeedDial/wiki/Synchronization-issues)
 
