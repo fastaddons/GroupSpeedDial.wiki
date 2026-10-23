@@ -105,10 +105,15 @@ You can check your [daily Cloud reload usage here](https://group-speed-dial.fast
 # 💳 All these features for a monthly/yearly payment???
 Hello,  
 Juraj here, author of ~20 extensions, most of them completely free.  
-If you decide to [upgrade to PRO](https://www.patreon.com/fastaddons), you are not supporting "big evil company", your money goes to independent skilled [full-time addon developer from Slovakia](https://blog.mozilla.org/addons/2020/06/15/Friend-Of-Add-ons-Juraj-Masiar/).  
+If you decide to [upgrade to PRO](https://github.com/fastaddons/GroupSpeedDial/wiki/How-to-get-a-PRO-version), you are not supporting "big evil company", your money goes to independent skilled [full-time addon developer from Slovakia](https://blog.mozilla.org/addons/2020/06/15/Friend-Of-Add-ons-Juraj-Masiar/).  
 
 This single extension is paying for all the work I'm doing (on all my extensions), and for all the bills I have to pay.  
 Thank you for supporting me! :)
 
 ![square_signal-2024-10-31-18-43-50-863](https://github.com/user-attachments/assets/0c14fa6c-e027-4939-9ea5-bd299be03dc2)  
 *[Juraj Mäsiar](https://www.linkedin.com/in/juraj-masiar/), Dolný Kubín office, October 2024*
+
+## See also:
+- ⚡ [How to get a PRO version](https://github.com/fastaddons/GroupSpeedDial/wiki/How-to-get-a-PRO-version)
+- ✅ [Activating PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/Activating-PRO-version) - by linking your account with Patreon
+
