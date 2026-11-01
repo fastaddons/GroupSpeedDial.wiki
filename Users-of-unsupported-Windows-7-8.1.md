@@ -15,7 +15,8 @@ I'm always trying to keep support with the currently supported browsers, these d
 - Chrome/Edge 140
 
 Everything older either won't work, or some features will break.  
-If you are using **Firefox ESR 115**, then you can install only old [Group Speed Dial version 26.0](https://addons.mozilla.org/firefox/downloads/file/4348052/groupspeeddial-26.0.xpi) (to install it from Addons Store, visit [version history page](https://addons.mozilla.org/addon/groupspeeddial/versions/) and find version 26.0).
+If you are using **Firefox ESR 115**, then you can install only old [Group Speed Dial version 26.0](https://github.com/fastaddons/GroupSpeedDial/raw/refs/heads/master/dist/groupspeeddial-26.0.xpi). To install it, first download the file, then drag and drop it onto the Firefox window.
+
 
 ## My PC is not compatible with Windows 11... or is it! :)  
 Microsoft doesn't want you to know that you can install Windows 11 on old hardware without TPM / modern CPU / Microsoft Account!  
