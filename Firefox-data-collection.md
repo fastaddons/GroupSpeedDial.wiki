@@ -1,12 +1,12 @@
 ## What is data collection consent?
 
-Firefox [recently announced](https://blog.mozilla.org/addons/2025/10/23/data-collection-consent-changes-for-new-firefox-extensions/) new `data collection consent` warning popup, that add-ons needs to display, it they transmit sensitive information.  
+Firefox [recently announced](https://blog.mozilla.org/addons/2025/10/23/data-collection-consent-changes-for-new-firefox-extensions/) new `data collection consent` warning popup, that add-ons needs to display, if they transmit personal data.  
 
-This is great for the user privacy, because you'll know beforehand, which data can addon transmit out of your device!
+This is great for the user privacy, because you'll know beforehand, which data can the addon transmit out of your device!
 
 However, the popup text is generic, and doesn't always match addon real behavior.  
 This can cause confusion and a huge negative feedback from users and addon authors:  
-https://discourse.mozilla.org/t/the-new-data-transmission-permissions-seem-to-be-misleading-to-users/149410
+https://discourse.mozilla.org/t/the-new-data-transmission-permissions-seem-to-be-misleading-to-users/149410/2
 
 ## Why `Group Speed Dial` needs `browsingActivity` permission?
 My speed dial stores your URLs, and if you enable synchronization with my cloud server, your dials data will be transmitted out of your PC.  
