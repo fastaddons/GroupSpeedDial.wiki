@@ -16,15 +16,16 @@ The web version of ****Group Speed Dial**** differs from the installed extension
 - it doesn't require any permissions
 
 ### ❌ Bad
-- [Live dials](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features#-live-dials) won't work
+- [Live dials](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features#-live-dials) nor [Automated actions](https://github.com/fastaddons/GroupSpeedDial/wiki/Automated-Actions) won't work
+- Firefox Containers and Private Windows support won't work
 - Auto-reload, including thumbnail generator won't work - dials will have to use "Public library" logos
 - Timer dial will work only if the dials page stays opened
 - Recently-closed tabs / Top sites dial won't work
-- several smaller features won't work, for example getting page name or fresh favicon
+- several smaller features won't work or will be limited, for example: fetching page name, getting fresh favicon, finding logos on page, loading remote content (background picture from URL)
 
 ## 🧩 Installing extension
 To get the best out of **Group Speed Dial**, install it to your browser from Add-ons/Web-extensions store:  
-- [Firefox Add-ons store](https://addons.mozilla.org/addon/groupspeeddial/)
+- [Firefox Add-ons store](https://addons.mozilla.org/addon/groupspeeddial/) - now with **`🏆 Recommended`** badge!
 - [Edge Add-ons store](https://microsoftedge.microsoft.com/addons/detail/group-speed-dial/kojjikkbfcjakhlofbjbnlmibabmmcie)
 - [Chrome Web Store (also for Brave, Vivaldi, Opera)](https://chromewebstore.google.com/detail/groupspeeddial/imfeikbeimbfpmgfkkmjekabdehiiajc)
 
