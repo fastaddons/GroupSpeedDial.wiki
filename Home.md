@@ -3,8 +3,9 @@
 💻 Install **Group Speed Dial** to your favorite browser: [Firefox](https://addons.mozilla.org/addon/groupspeeddial/) / [Edge](https://microsoftedge.microsoft.com/addons/detail/group-speed-dial/kojjikkbfcjakhlofbjbnlmibabmmcie) / [Chrome (Brave, Vivaldi, Opera)](https://chromewebstore.google.com/detail/groupspeeddial/imfeikbeimbfpmgfkkmjekabdehiiajc) or use the Web version [Cloud dials](https://github.com/fastaddons/GroupSpeedDial/wiki/Cloud-Dials-web-page) (requires cloud account).
 
 ## PRO features ##
-By upgrading to PRO, you will further boost your productivity, and you will support development of this extension!
-- ✅ **[Activating PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/Activating-PRO-version) - by linking your account with Patreon**
+By [upgrading to PRO](https://github.com/fastaddons/GroupSpeedDial/wiki/How-to-get-a-PRO-version), you will further boost your productivity, and you will support development of this extension!
+- ♾️ **[Lifetime PRO version](https://github.com/fastaddons/GroupSpeedDial/wiki/How-to-get-a-PRO-version)**
+- ✅ **[Activating PRO features with Patreon subscription](https://github.com/fastaddons/GroupSpeedDial/wiki/Activating-PRO-version)**
 - 📈 **[List of PRO features](https://github.com/fastaddons/GroupSpeedDial/wiki/PRO-version-features)**
 
 ## How to: ##
