@@ -1,4 +1,16 @@
-Currently, the PRO version can be purchased only through Patreon subscription:  
+## ♾️ Lifetime licenses are now available (Happy Christmas 🎉)  
+You can now purchase lifetime PRO version of my `Group Speed Dial` for 99€ _(VAT included)_.
+
+https://group-speed-dial.fastaddons.com/checkout
+
+This includes all future updates!
+
+**Thank you for supporting my work!**
+
+---
+
+## 🅿️ Patreon monthly subscription stays available
+To upgrade to PRO through Patreon:
 
 1. open page:  
 https://www.patreon.com/fastaddons
